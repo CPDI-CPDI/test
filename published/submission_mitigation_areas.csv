@@ -19,6 +19,10 @@ submission_id,og_record_id,catalog_version,mitigation_phase,mitigation_area,poin
 1257e5c1-243f-4ab8-be42-e7433c8ebe70-1,1257e5c1-243f-4ab8-be42-e7433c8ebe70,0.10.0,implementation,Data quality,9,14,64.3
 1257e5c1-243f-4ab8-be42-e7433c8ebe70-1,1257e5c1-243f-4ab8-be42-e7433c8ebe70,0.10.0,implementation,Privacy,4,5,80.0
 1257e5c1-243f-4ab8-be42-e7433c8ebe70-1,1257e5c1-243f-4ab8-be42-e7433c8ebe70,0.10.0,implementation,Procedural fairness,22,25,88.0
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,implementation,Consultation,2,10,20.0
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,implementation,Data quality,3,14,21.4
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,implementation,Privacy,6,9,66.7
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,implementation,Procedural fairness,40,44,90.9
 240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378-1,240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378,0.10.0,implementation,Consultation,2,2,100.0
 240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378-1,240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378,0.10.0,implementation,Data quality,7,14,50.0
 240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378-1,240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378,0.10.0,implementation,Privacy,1,5,20.0

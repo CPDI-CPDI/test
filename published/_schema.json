@@ -24,7 +24,7 @@
         "mapped",
         "shown"
       ],
-      "row_count": 4206
+      "row_count": 4374
     },
     "catalog_versions": {
       "columns": [
@@ -86,7 +86,7 @@
         "submission_count_estimate",
         "has_json"
       ],
-      "row_count": 40
+      "row_count": 41
     },
     "og_resources": {
       "columns": [
@@ -102,7 +102,7 @@
         "size_bytes",
         "last_modified"
       ],
-      "row_count": 169
+      "row_count": 172
     },
     "option_point_items": {
       "columns": [
@@ -173,7 +173,7 @@
         "hidden_reason",
         "answered"
       ],
-      "row_count": 6522
+      "row_count": 6817
     },
     "question_map": {
       "columns": [
@@ -306,7 +306,7 @@
         "max_points",
         "pct_of_max"
       ],
-      "row_count": 164
+      "row_count": 168
     },
     "submissions": {
       "columns": [
@@ -333,7 +333,7 @@
         "extraction_method",
         "is_current"
       ],
-      "row_count": 41
+      "row_count": 42
     },
     "system_services": {
       "columns": [
@@ -375,7 +375,7 @@
         "service_match_confidence",
         "crosswalk_status"
       ],
-      "row_count": 39
+      "row_count": 40
     }
   }
 }

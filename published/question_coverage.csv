@@ -764,6 +764,301 @@ submission_id,og_record_id,catalog_version,field_name,qm_key,question_uid,point_
 1257e5c1-243f-4ab8-be42-e7433c8ebe70-1,1257e5c1-243f-4ab8-be42-e7433c8ebe70,0.10.0,consultationDesign4-other,0.10.0|consultationDesign4-other,92,mitigation,Consultation,design,Y,N,N,other phase,N
 1257e5c1-243f-4ab8-be42-e7433c8ebe70-1,1257e5c1-243f-4ab8-be42-e7433c8ebe70,0.10.0,consultationImplementation2-other,0.10.0|consultationImplementation2-other,91,mitigation,Consultation,implementation,Y,N,Y,,Y
 1257e5c1-243f-4ab8-be42-e7433c8ebe70-1,1257e5c1-243f-4ab8-be42-e7433c8ebe70,0.10.0,consultationImplementation4-other,0.10.0|consultationImplementation4-other,92,mitigation,Consultation,implementation,Y,N,N,parent not shown,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectAIAnumber,1.0.1|projectAIAnumber,122,none,,,N,N,Y,,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectDetailsRespondent,1.0.1|projectDetailsRespondent,1,none,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectDetailsJob,1.0.1|projectDetailsJob,2,none,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,ADMresponsible,1.0.1|ADMresponsible,123,none,,,N,N,Y,,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectDetailsDepartment-NS,1.0.1|projectDetailsDepartment-NS,3,none,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectDetailsBranch,1.0.1|projectDetailsBranch,4,none,,,N,N,Y,,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultedTeams,1.0.1|consultedTeams,124,none,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectDetailsTitle,1.0.1|projectDetailsTitle,5,none,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectDetailsID,1.0.1|projectDetailsID,57,none,,,N,N,Y,,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,ServiceID,1.0.1|ServiceID,125,none,,,N,N,Y,,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectDetailsProgram,1.0.1|projectDetailsProgram,58,none,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectDetailsPhase,1.0.1|projectDetailsPhase,59,none,,,N,Y,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectDetailsDescription,1.0.1|projectDetailsDescription,6,none,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers1,1.0.1|businessDrivers1,7,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers3,1.0.1|businessDrivers3,95,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers4,1.0.1|businessDrivers4,96,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers5,1.0.1|businessDrivers5,97,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers5B,1.0.1|businessDrivers5B,126,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers7,1.0.1|businessDrivers7,99,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers8,1.0.1|businessDrivers8,100,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers6A,1.0.1|businessDrivers6A,127,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers6B,1.0.1|businessDrivers6B,128,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers6C,1.0.1|businessDrivers6C,129,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers6D,1.0.1|businessDrivers6D,130,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers9,1.0.1|businessDrivers9,101,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers11,1.0.1|businessDrivers11,103,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile1,1.0.1|riskProfile1,60,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile2,1.0.1|riskProfile2,61,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile3,1.0.1|riskProfile3,62,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile4,1.0.1|riskProfile4,246,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile7,1.0.1|riskProfile7,134,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile8,1.0.1|riskProfile8,135,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectAuthority1,1.0.1|projectAuthority1,64,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,projectAuthority2,1.0.1|projectAuthority2,139,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem1,1.0.1|aboutSystem1,9,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem3,1.0.1|aboutSystem3,140,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem4,1.0.1|aboutSystem4,144,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem5,1.0.1|aboutSystem5,148,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem6,1.0.1|aboutSystem6,40,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem7,1.0.1|aboutSystem7,152,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem8,1.0.1|aboutSystem8,153,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem9,1.0.1|aboutSystem9,155,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem10A,1.0.1|aboutSystem10A,48,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem11,1.0.1|aboutSystem11,156,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem12,1.0.1|aboutSystem12,157,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm1,1.0.1|aboutAlgorithm1,65,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm2,1.0.1|aboutAlgorithm2,66,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm3,1.0.1|aboutAlgorithm3,158,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm4,1.0.1|aboutAlgorithm4,159,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm5,1.0.1|aboutAlgorithm5,160,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm6,1.0.1|aboutAlgorithm6,161,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm7,1.0.1|aboutAlgorithm7,162,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm8,1.0.1|aboutAlgorithm8,163,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm9,1.0.1|aboutAlgorithm9,165,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm11,1.0.1|aboutAlgorithm11,167,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,decisionSector3,1.0.1|decisionSector3,107,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,decisionSector1,1.0.1|decisionSector1,11,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact30,1.0.1|impact30,108,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact31,1.0.1|impact31,109,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact3,1.0.1|impact3,55,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact3A,1.0.1|impact3A,170,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact4A,1.0.1|impact4A,63,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact20,1.0.1|impact20,110,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact21,1.0.1|impact21,111,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact22,1.0.1|impact22,112,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact5,1.0.1|impact5,15,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact6,1.0.1|impact6,16,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact7,1.0.1|impact7,17,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact8,1.0.1|impact8,18,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact9,1.0.1|impact9,19,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact10,1.0.1|impact10,20,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact24,1.0.1|impact24,21,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact25,1.0.1|impact25,22,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact11,1.0.1|impact11,23,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact12,1.0.1|impact12,24,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact13,1.0.1|impact13,245,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact14,1.0.1|impact14,26,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact15,1.0.1|impact15,25,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact16,1.0.1|impact16,115,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact18,1.0.1|impact18,172,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact19I,1.0.1|impact19I,176,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact23,1.0.1|impact23,179,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact26,1.0.1|impact26,182,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact28,1.0.1|impact28,186,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact28A,1.0.1|impact28A,187,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource1,1.0.1|aboutDataSource1,27,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource15,1.0.1|aboutDataSource15,190,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource16,1.0.1|aboutDataSource16,194,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource2,1.0.1|aboutDataSource2,28,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource17,1.0.1|aboutDataSource17,199,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource3,1.0.1|aboutDataSource3,29,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource4,1.0.1|aboutDataSource4,30,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource5,1.0.1|aboutDataSource5,31,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource6,1.0.1|aboutDataSource6,32,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource7,1.0.1|aboutDataSource7,33,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource8,1.0.1|aboutDataSource8,34,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource13,1.0.1|aboutDataSource13,117,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSourceType1,1.0.1|aboutDataSourceType1,35,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSourceType3,1.0.1|aboutDataSourceType3,203,raw,,,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign1,1.0.1|consultationDesign1,69,mitigation,Consultation,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign3,1.0.1|consultationDesign3,71,mitigation,Consultation,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign5,1.0.1|consultationDesign5,205,mitigation,Consultation,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign6,1.0.1|consultationDesign6,206,mitigation,Consultation,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign7,1.0.1|consultationDesign7,209,mitigation,Consultation,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign8,1.0.1|consultationDesign8,212,mitigation,Consultation,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign9,1.0.1|consultationDesign9,214,mitigation,Consultation,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation1,1.0.1|consultationImplementation1,69,mitigation,Consultation,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation3,1.0.1|consultationImplementation3,71,mitigation,Consultation,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation5,1.0.1|consultationImplementation5,205,mitigation,Consultation,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation6,1.0.1|consultationImplementation6,206,mitigation,Consultation,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation7,1.0.1|consultationImplementation7,209,mitigation,Consultation,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation8,1.0.1|consultationImplementation8,212,mitigation,Consultation,implementation,N,N,Y,,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation9,1.0.1|consultationImplementation9,214,mitigation,Consultation,implementation,N,N,Y,,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign1,1.0.1|dataQualityDesign1,73,mitigation,Data quality,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign3,1.0.1|dataQualityDesign3,38,mitigation,Data quality,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign5,1.0.1|dataQualityDesign5,39,mitigation,Data quality,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign8,1.0.1|dataQualityDesign8,41,mitigation,Data quality,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign10,1.0.1|dataQualityDesign10,42,mitigation,Data quality,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation1,1.0.1|dataQualityImplementation1,73,mitigation,Data quality,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation3,1.0.1|dataQualityImplementation3,38,mitigation,Data quality,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation5,1.0.1|dataQualityImplementation5,39,mitigation,Data quality,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation8,1.0.1|dataQualityImplementation8,41,mitigation,Data quality,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation10,1.0.1|dataQualityImplementation10,42,mitigation,Data quality,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign1,1.0.1|fairnessDesign1,43,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign1A,1.0.1|fairnessDesign1A,46,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign2,1.0.1|fairnessDesign2,44,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign3,1.0.1|fairnessDesign3,45,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign4,1.0.1|fairnessDesign4,85,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign5,1.0.1|fairnessDesign5,249,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign7,1.0.1|fairnessDesign7,49,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign10,1.0.1|fairnessDesign10,52,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign8,1.0.1|fairnessDesign8,50,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign9,1.0.1|fairnessDesign9,51,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign12,1.0.1|fairnessDesign12,54,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign13,1.0.1|fairnessDesign13,83,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign16,1.0.1|fairnessDesign16,86,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign17,1.0.1|fairnessDesign17,250,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign18,1.0.1|fairnessDesign18,225,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign19,1.0.1|fairnessDesign19,227,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign20,1.0.1|fairnessDesign20,228,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign21,1.0.1|fairnessDesign21,229,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign22,1.0.1|fairnessDesign22,231,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign22A,1.0.1|fairnessDesign22A,232,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign23,1.0.1|fairnessDesign23,233,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign24,1.0.1|fairnessDesign24,234,mitigation,Procedural fairness,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation1,1.0.1|fairnessImplementation1,43,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation1A,1.0.1|fairnessImplementation1A,46,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation2,1.0.1|fairnessImplementation2,44,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation3,1.0.1|fairnessImplementation3,45,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation4,1.0.1|fairnessImplementation4,85,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation5,1.0.1|fairnessImplementation5,249,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation7,1.0.1|fairnessImplementation7,49,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation10,1.0.1|fairnessImplementation10,52,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation8,1.0.1|fairnessImplementation8,50,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation9,1.0.1|fairnessImplementation9,51,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation12,1.0.1|fairnessImplementation12,54,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation13,1.0.1|fairnessImplementation13,83,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation16,1.0.1|fairnessImplementation16,86,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation17,1.0.1|fairnessImplementation17,250,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation18,1.0.1|fairnessImplementation18,225,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation19,1.0.1|fairnessImplementation19,227,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation20,1.0.1|fairnessImplementation20,228,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation21,1.0.1|fairnessImplementation21,229,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation22,1.0.1|fairnessImplementation22,231,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation22A,1.0.1|fairnessImplementation22A,232,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation23,1.0.1|fairnessImplementation23,233,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation24,1.0.1|fairnessImplementation24,234,mitigation,Procedural fairness,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign1,1.0.1|privacyDesign1,81,mitigation,Privacy,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign2,1.0.1|privacyDesign2,82,mitigation,Privacy,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign9,1.0.1|privacyDesign9,239,mitigation,Privacy,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign3,1.0.1|privacyDesign3,93,mitigation,Privacy,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign4,1.0.1|privacyDesign4,94,mitigation,Privacy,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign7,1.0.1|privacyDesign7,120,mitigation,Privacy,design,N,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation1,1.0.1|privacyImplementation1,251,mitigation,Privacy,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation2,1.0.1|privacyImplementation2,82,mitigation,Privacy,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation9,1.0.1|privacyImplementation9,239,mitigation,Privacy,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation3,1.0.1|privacyImplementation3,93,mitigation,Privacy,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation4,1.0.1|privacyImplementation4,94,mitigation,Privacy,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation7,1.0.1|privacyImplementation7,120,mitigation,Privacy,implementation,N,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,motivation-other,1.0.1|motivation-other,8,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers10,1.0.1|businessDrivers10,102,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,businessDrivers12,1.0.1|businessDrivers12,104,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile2A,1.0.1|riskProfile2A,131,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile3A,1.0.1|riskProfile3A,132,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile4B,1.0.1|riskProfile4B,133,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile8A,1.0.1|riskProfile8A,136,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile9,1.0.1|riskProfile9,137,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,riskProfile10,1.0.1|riskProfile10,138,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem2,1.0.1|aboutSystem2,10,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem3A,1.0.1|aboutSystem3A,141,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem3B,1.0.1|aboutSystem3B,142,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem3C,1.0.1|aboutSystem3C,143,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem4A,1.0.1|aboutSystem4A,145,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem4B,1.0.1|aboutSystem4B,146,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem4C,1.0.1|aboutSystem4C,147,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem5A,1.0.1|aboutSystem5A,149,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem5B,1.0.1|aboutSystem5B,150,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem5C,1.0.1|aboutSystem5C,151,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutSystem8A,1.0.1|aboutSystem8A,154,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm8A,1.0.1|aboutAlgorithm8A,164,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm9A,1.0.1|aboutAlgorithm9A,166,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm11A,1.0.1|aboutAlgorithm11A,168,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutAlgorithm11B,1.0.1|aboutAlgorithm11B,169,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,decisionSector2,1.0.1|decisionSector2,247,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact22A,1.0.1|impact22A,113,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact18A,1.0.1|impact18A,173,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact18B,1.0.1|impact18B,174,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact18C,1.0.1|impact18C,175,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact19IY,1.0.1|impact19IY,177,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact19IN,1.0.1|impact19IN,178,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact23Y,1.0.1|impact23Y,180,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact23N,1.0.1|impact23N,181,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact26U,1.0.1|impact26U,183,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact27,1.0.1|impact27,184,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,impact27YN,1.0.1|impact27YN,185,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource9,1.0.1|aboutDataSource9,88,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource10,1.0.1|aboutDataSource10,89,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource11,1.0.1|aboutDataSource11,90,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource12,1.0.1|aboutDataSource12,116,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource14,1.0.1|aboutDataSource14,188,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource14A,1.0.1|aboutDataSource14A,189,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource15Y,1.0.1|aboutDataSource15Y,191,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource15N,1.0.1|aboutDataSource15N,192,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource15U,1.0.1|aboutDataSource15U,193,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource16Y,1.0.1|aboutDataSource16Y,195,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource16N,1.0.1|aboutDataSource16N,196,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource16U,1.0.1|aboutDataSource16U,197,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource2A,1.0.1|aboutDataSource2A,198,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource17Y,1.0.1|aboutDataSource17Y,200,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource17N,1.0.1|aboutDataSource17N,201,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSource17U,1.0.1|aboutDataSource17U,202,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSourceType2,1.0.1|aboutDataSourceType2,36,raw,,,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,aboutDataSourceType3A,1.0.1|aboutDataSourceType3A,204,raw,,,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign2,1.0.1|consultationDesign2,70,mitigation,Consultation,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign4,1.0.1|consultationDesign4,72,mitigation,Consultation,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign6A,1.0.1|consultationDesign6A,207,mitigation,Consultation,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign6B,1.0.1|consultationDesign6B,208,mitigation,Consultation,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign7A,1.0.1|consultationDesign7A,210,mitigation,Consultation,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign7B,1.0.1|consultationDesign7B,211,mitigation,Consultation,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign8A,1.0.1|consultationDesign8A,213,mitigation,Consultation,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation2,1.0.1|consultationImplementation2,70,mitigation,Consultation,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation4,1.0.1|consultationImplementation4,72,mitigation,Consultation,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation6A,1.0.1|consultationImplementation6A,207,mitigation,Consultation,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation6B,1.0.1|consultationImplementation6B,208,mitigation,Consultation,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation7A,1.0.1|consultationImplementation7A,210,mitigation,Consultation,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation7B,1.0.1|consultationImplementation7B,211,mitigation,Consultation,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation8A,1.0.1|consultationImplementation8A,213,mitigation,Consultation,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign2,1.0.1|dataQualityDesign2,80,mitigation,Data quality,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign11,1.0.1|dataQualityDesign11,215,mitigation,Data quality,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign4,1.0.1|dataQualityDesign4,74,mitigation,Data quality,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign12,1.0.1|dataQualityDesign12,216,mitigation,Data quality,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign6,1.0.1|dataQualityDesign6,248,mitigation,Data quality,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign7,1.0.1|dataQualityDesign7,217,mitigation,Data quality,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign7A,1.0.1|dataQualityDesign7A,218,mitigation,Data quality,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign9,1.0.1|dataQualityDesign9,76,mitigation,Data quality,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityDesign9A,1.0.1|dataQualityDesign9A,219,mitigation,Data quality,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation2,1.0.1|dataQualityImplementation2,80,mitigation,Data quality,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation11,1.0.1|dataQualityImplementation11,215,mitigation,Data quality,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation4,1.0.1|dataQualityImplementation4,74,mitigation,Data quality,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation12,1.0.1|dataQualityImplementation12,216,mitigation,Data quality,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation6,1.0.1|dataQualityImplementation6,248,mitigation,Data quality,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation7,1.0.1|dataQualityImplementation7,217,mitigation,Data quality,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation6A,1.0.1|dataQualityImplementation6A,218,mitigation,Data quality,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation9,1.0.1|dataQualityImplementation9,76,mitigation,Data quality,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,dataQualityImplementation9A,1.0.1|dataQualityImplementation9A,219,mitigation,Data quality,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign12A,1.0.1|fairnessDesign12A,222,mitigation,Procedural fairness,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign12B,1.0.1|fairnessDesign12B,223,mitigation,Procedural fairness,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign13A,1.0.1|fairnessDesign13A,224,mitigation,Procedural fairness,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign18A,1.0.1|fairnessDesign18A,226,mitigation,Procedural fairness,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign21A,1.0.1|fairnessDesign21A,230,mitigation,Procedural fairness,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign24A,1.0.1|fairnessDesign24A,235,mitigation,Procedural fairness,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign24AA,1.0.1|fairnessDesign24AA,236,mitigation,Procedural fairness,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessDesign24B,1.0.1|fairnessDesign24B,237,mitigation,Procedural fairness,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation12A,1.0.1|fairnessImplementation12A,222,mitigation,Procedural fairness,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation12B,1.0.1|fairnessImplementation12B,223,mitigation,Procedural fairness,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation13A,1.0.1|fairnessImplementation13A,224,mitigation,Procedural fairness,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation18A,1.0.1|fairnessImplementation18A,226,mitigation,Procedural fairness,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation21A,1.0.1|fairnessImplementation21A,230,mitigation,Procedural fairness,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation24A,1.0.1|fairnessImplementation24A,235,mitigation,Procedural fairness,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation24AA,1.0.1|fairnessImplementation24AA,236,mitigation,Procedural fairness,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,fairnessImplementation24B,1.0.1|fairnessImplementation24B,237,mitigation,Procedural fairness,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign5,1.0.1|privacyDesign5,118,mitigation,Privacy,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign6,1.0.1|privacyDesign6,119,mitigation,Privacy,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign2A,1.0.1|privacyDesign2A,238,mitigation,Privacy,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign9A,1.0.1|privacyDesign9A,240,mitigation,Privacy,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyDesign8,1.0.1|privacyDesign8,121,mitigation,Privacy,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation5,1.0.1|privacyImplementation5,118,mitigation,Privacy,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation6,1.0.1|privacyImplementation6,119,mitigation,Privacy,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation2A,1.0.1|privacyImplementation2A,238,mitigation,Privacy,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation9A,1.0.1|privacyImplementation9A,240,mitigation,Privacy,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,privacyImplementation8,1.0.1|privacyImplementation8,121,mitigation,Privacy,implementation,Y,N,N,condition not met,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign2-other,1.0.1|consultationDesign2-other,91,mitigation,Consultation,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationDesign4-other,1.0.1|consultationDesign4-other,92,mitigation,Consultation,design,Y,N,N,other phase,N
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation2-other,1.0.1|consultationImplementation2-other,91,mitigation,Consultation,implementation,Y,N,Y,,Y
+20aa6a7a-37c1-4b79-abe8-d977cb4c8563-1,20aa6a7a-37c1-4b79-abe8-d977cb4c8563,1.0.1,consultationImplementation4-other,1.0.1|consultationImplementation4-other,92,mitigation,Consultation,implementation,Y,N,N,parent not shown,N
 240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378-1,240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378,0.10.0,projectDetailsRespondent,0.10.0|projectDetailsRespondent,1,none,,,N,N,Y,,Y
 240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378-1,240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378,0.10.0,projectDetailsJob,0.10.0|projectDetailsJob,2,none,,,N,N,Y,,Y
 240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378-1,240f1dbc-a3b5-46b1-9b5f-d0d3cbec9378,0.10.0,projectDetailsDepartment-NS,0.10.0|projectDetailsDepartment-NS,3,none,,,N,N,Y,,Y
