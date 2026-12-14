@@ -1138,7 +1138,7 @@ s’agit-il (Cochez toutes les réponses qui s’appliquent)?",,
 2,1.0.1,projectDetailsRespondent,projectDetails,Project Details,Détails du projet,2,projectDetailsPanel-NS,NS,none,,text,N,,0,0,Name of Respondent,Nom de la personne sondée,The name of the respondent is the name of the person that answers the questions.,Le nom de la personne répondant aux questions.
 3,1.0.1,projectDetailsJob,projectDetails,Project Details,Détails du projet,2,projectDetailsPanel-NS,NS,none,,text,N,,0,0,Job Title,Titre du poste,,
 4,1.0.1,ADMresponsible,projectDetails,Project Details,Détails du projet,2,projectDetailsPanel-NS,NS,none,,text,N,,0,0,Name of ADM responsible for the program using the automated decision system ,Nom du sous-ministre adjoint ou de la sous-ministre adjointe responsable du programme pour lequel le système décisionnel automatisé est utilisé,,
-5,1.0.1,projectDetailsDepartment-NS,projectDetails,Project Details,Détails du projet,2,projectDetailsPanel-NS,NS,none,,dropdown,N,,102,0,Department,Ministère,,
+5,1.0.1,projectDetailsDepartment-NS,projectDetails,Project Details,Détails du projet,2,projectDetailsPanel-NS,NS,none,,dropdown,N,,103,0,Department,Ministère,,
 6,1.0.1,projectDetailsBranch,projectDetails,Project Details,Détails du projet,2,projectDetailsPanel-NS,NS,none,,text,N,,0,0,Branch,Direction générale,,
 7,1.0.1,consultedTeams,projectDetails,Project Details,Détails du projet,2,projectDetailsPanel-NS,NS,none,,text,N,,0,0,Teams consulted on completion of the Algorithmic Impact Assessment,Équipes consultées lors de l'EIA,,
 8,1.0.1,projectDetailsTitle,projectDetails,Project Details,Détails du projet,2,projectDetailsPanel-NS,NS,none,,text,N,,0,0,Project Title,Titre du projet,,

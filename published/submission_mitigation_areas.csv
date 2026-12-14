@@ -39,10 +39,18 @@ submission_id,og_record_id,catalog_version,mitigation_phase,mitigation_area,poin
 452e10be-383d-4d7a-9c7d-6484dc366a4a-1,452e10be-383d-4d7a-9c7d-6484dc366a4a,1.0.1,implementation,Data quality,11,14,78.6
 452e10be-383d-4d7a-9c7d-6484dc366a4a-1,452e10be-383d-4d7a-9c7d-6484dc366a4a,1.0.1,implementation,Privacy,7,9,77.8
 452e10be-383d-4d7a-9c7d-6484dc366a4a-1,452e10be-383d-4d7a-9c7d-6484dc366a4a,1.0.1,implementation,Procedural fairness,41,44,93.2
+4cf96fc1-101d-408d-b0d2-2745ac066e06-1,4cf96fc1-101d-408d-b0d2-2745ac066e06,1.0.1,implementation,Consultation,2,10,20.0
+4cf96fc1-101d-408d-b0d2-2745ac066e06-1,4cf96fc1-101d-408d-b0d2-2745ac066e06,1.0.1,implementation,Data quality,3,14,21.4
+4cf96fc1-101d-408d-b0d2-2745ac066e06-1,4cf96fc1-101d-408d-b0d2-2745ac066e06,1.0.1,implementation,Privacy,6,9,66.7
+4cf96fc1-101d-408d-b0d2-2745ac066e06-1,4cf96fc1-101d-408d-b0d2-2745ac066e06,1.0.1,implementation,Procedural fairness,40,44,90.9
 52b8574d-5c95-463b-b375-8edd092cea30-1,52b8574d-5c95-463b-b375-8edd092cea30,0.10.0,implementation,Consultation,2,2,100.0
 52b8574d-5c95-463b-b375-8edd092cea30-1,52b8574d-5c95-463b-b375-8edd092cea30,0.10.0,implementation,Data quality,7,14,50.0
 52b8574d-5c95-463b-b375-8edd092cea30-1,52b8574d-5c95-463b-b375-8edd092cea30,0.10.0,implementation,Privacy,4,5,80.0
 52b8574d-5c95-463b-b375-8edd092cea30-1,52b8574d-5c95-463b-b375-8edd092cea30,0.10.0,implementation,Procedural fairness,24,25,96.0
+66f2c282-d34a-4f06-96cd-0fcb6e8b91cc-1,66f2c282-d34a-4f06-96cd-0fcb6e8b91cc,1.0.1,implementation,Consultation,2,10,20.0
+66f2c282-d34a-4f06-96cd-0fcb6e8b91cc-1,66f2c282-d34a-4f06-96cd-0fcb6e8b91cc,1.0.1,implementation,Data quality,10,14,71.4
+66f2c282-d34a-4f06-96cd-0fcb6e8b91cc-1,66f2c282-d34a-4f06-96cd-0fcb6e8b91cc,1.0.1,implementation,Privacy,4,9,44.4
+66f2c282-d34a-4f06-96cd-0fcb6e8b91cc-1,66f2c282-d34a-4f06-96cd-0fcb6e8b91cc,1.0.1,implementation,Procedural fairness,39,44,88.6
 6b429c8e-ee5b-451a-883f-b6180ada9286-1,6b429c8e-ee5b-451a-883f-b6180ada9286,0.10.0,implementation,Consultation,1,2,50.0
 6b429c8e-ee5b-451a-883f-b6180ada9286-1,6b429c8e-ee5b-451a-883f-b6180ada9286,0.10.0,implementation,Data quality,7,14,50.0
 6b429c8e-ee5b-451a-883f-b6180ada9286-1,6b429c8e-ee5b-451a-883f-b6180ada9286,0.10.0,implementation,Privacy,5,5,100.0

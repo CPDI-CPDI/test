@@ -6,28 +6,28 @@ with them. Anything reading them can rely on that.
 
 | Table | Rows | Columns |
 |---|---|---|
-| `answers` | 4374 | 15 |
+| `answers` | 4712 | 15 |
 | `catalog_versions` | 10 | 13 |
 | `crosswalk_gaps` | 0 | 9 |
-| `departments` | 102 | 4 |
-| `og_records` | 41 | 16 |
-| `og_resources` | 172 | 11 |
+| `departments` | 103 | 4 |
+| `og_records` | 43 | 16 |
+| `og_resources` | 178 | 11 |
 | `option_point_items` | 409 | 5 |
 | `option_points` | 86 | 3 |
 | `option_set_items` | 333 | 4 |
 | `option_sets` | 61 | 3 |
 | `question_changes` | 1049 | 12 |
-| `question_coverage` | 6817 | 14 |
+| `question_coverage` | 7407 | 14 |
 | `question_map` | 1419 | 31 |
 | `question_options` | 996 | 7 |
 | `questions` | 241 | 15 |
 | `section_versions` | 150 | 13 |
 | `sections` | 21 | 12 |
 | `services` | 0 | 12 |
-| `submission_mitigation_areas` | 168 | 8 |
-| `submissions` | 42 | 22 |
+| `submission_mitigation_areas` | 176 | 8 |
+| `submissions` | 44 | 22 |
 | `system_services` | 0 | 11 |
-| `systems` | 40 | 21 |
+| `systems` | 42 | 21 |
 
 ## Reading them from a report
 

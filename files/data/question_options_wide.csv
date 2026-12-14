@@ -3190,469 +3190,470 @@
 100,5,1.0.1,projectDetailsDepartment-NS,183,99,0,Office of the Parliamentary Budget Officer,Bureau du directeur parlementaire du budget
 101,5,1.0.1,projectDetailsDepartment-NS,192,100,0,Secretariat of the National Security and Intelligence Committee of Parliamentarians,Secrétariat du Comité des parlementaires sur la sécurité nationale et le renseignement
 102,5,1.0.1,projectDetailsDepartment-NS,193,101,0,Impact Assessment Agency of Canada,Agence d'évaluation d'impact du Canada
-103,12,1.0.1,projectDetailsPhase,item1,0,0,Design,Conception
-104,12,1.0.1,projectDetailsPhase,item2,1,0,Implementation,Mise en oeuvre
-105,14,1.0.1,businessDrivers1,item1,0,0,Reduce existing backlog of work or cases,Arriéré de travail ou de cas existant
-106,14,1.0.1,businessDrivers1,item2,1,0,Improve overall quality of decisions,Amélioration de la qualité générale des décisions
-107,14,1.0.1,businessDrivers1,item3,2,0,Lower transaction costs of an existing program,Réduction des coûts de transaction d'un programme existant
-108,14,1.0.1,businessDrivers1,item4,3,0,Perform tasks that humans could not accomplish in a reasonable period of time,Exécution par le système de tâches qu'une personne n'est pas en mesure d'accomplir dans un délai raisonnable
-109,14,1.0.1,businessDrivers1,item5,4,0,Use innovative approaches,Utilisation d'approches novatrices
-110,14,1.0.1,businessDrivers1,item6,5,0,Other (specify),Autre (veuillez préciser)
-111,18,1.0.1,businessDrivers5,item1-2,0,2,Slightly effective,Légèrement efficace
-112,18,1.0.1,businessDrivers5,item2-1,1,1,Moderately effective,Modérément efficace
-113,18,1.0.1,businessDrivers5,item3-0,2,0,Very effective,Très efficace
-114,26,1.0.1,businessDrivers9,item1-0,0,0,Yes,Oui
-115,26,1.0.1,businessDrivers9,item2-1,1,1,No,Non
-116,28,1.0.1,businessDrivers11,item1-2,0,2,Service cannot be delivered at all,La prestation du service serait impossible
-117,28,1.0.1,businessDrivers11,item2-0,1,0,Service cannot be delivered in a timely or efficient manner,La prestation du service ne pourrait pas être effectuée en temps voulu ou de manière efficace
-118,28,1.0.1,businessDrivers11,item3-0,2,0,Service costs are too high,Les coûts du service seraient trop élevés
-119,28,1.0.1,businessDrivers11,item4-0,3,0,Service quality is not as high,La qualité du service ne serait pas aussi élevée
-120,28,1.0.1,businessDrivers11,item5-0,4,0,Service delivery cannot achieve performance targets,Les objectifs de rendement liés à la prestation du service ne pourraient pas être atteints
-121,28,1.0.1,businessDrivers11,item6-0,5,0,Other (specify),Autre (veuillez préciser)
-122,30,1.0.1,riskProfile1,item1-3,0,3,Yes,Oui
-123,30,1.0.1,riskProfile1,item2-0,1,0,No,Non
-124,31,1.0.1,riskProfile2,item1-3,0,3,Yes,Oui
-125,31,1.0.1,riskProfile2,item2-0,1,0,No,Non
-126,33,1.0.1,riskProfile3,item1-1,0,1,Yes,Oui
-127,33,1.0.1,riskProfile3,item2-0,1,0,No,Non
-128,35,1.0.1,riskProfile4,item1-0,0,0,"Assessment has been conducted, and no barriers were identified.",Une évaluation a été effectuée et aucune difficulté n’a été cernée.
-129,35,1.0.1,riskProfile4,item2-0,1,0,"Assessment has been conducted, barriers were identified, and measures are in place or planned to remove or prevent them.","Une évaluation a été effectuée, des difficultés ont été cernées et des mesures sont en place ou prévues pour les éliminer ou les prévenir."
-130,35,1.0.1,riskProfile4,item3-4,2,4,"Assessment was conducted, barriers were identified, and no measures were put in place or planned to remove or prevent them.","Une évaluation a été effectuée, des difficultés ont été cernées et aucune mesure n’a été mise en place ou n’est prévue pour les éliminer ou les prévenir."
-131,35,1.0.1,riskProfile4,item4-4,3,4,No assessment has been conducted.,Aucune évaluation n’a été effectuée.
-132,37,1.0.1,riskProfile7,item1-3,0,3,Yes,Oui
-133,37,1.0.1,riskProfile7,item2-0,1,0,No,Non
-134,38,1.0.1,riskProfile8,item1-1,0,1,Yes,Oui
-135,38,1.0.1,riskProfile8,item2-0,1,0,No,Non
-136,40,1.0.1,riskProfile9,item1-0,0,0,Yes,Oui
-137,40,1.0.1,riskProfile9,item2-0,1,0,No,Non
-138,41,1.0.1,riskProfile10,item1-0,0,0,Yes,Oui
-139,41,1.0.1,riskProfile10,item2-0,1,0,No,Non
-140,42,1.0.1,projectAuthority1,item1-2,0,2,Yes,Oui
-141,42,1.0.1,projectAuthority1,item2-0,1,0,No,Non
-142,44,1.0.1,aboutSystem1,item1,0,0,"Image and object recognition: Analyzing large data sets to automate the recognition, classification, and context associated with an image or object","Reconnaissance d'images et d'objets : Analyse de vastes jeux de données pour l'automatisation de la reconnaissance, de la classification et du contexte associés à une image ou à un objet"
-143,44,1.0.1,aboutSystem1,item2,1,0,"Text and speech analysis: Analyzing large data sets to recognize, process, and categorize text, speech and voice, and make recommendations based on the categorization","Analyse du texte et de la parole : Analyse de vastes jeux de données pour la reconnaissance, le traitement et la catégorisation de textes, de la parole et de la voix, ainsi que la formulation de recommandations fondées sur la catégorisation"
-144,44,1.0.1,aboutSystem1,item3,2,0,Risk assessment: Analyzing large data sets to identify patterns and recommend courses of action and in some cases trigger specific actions,"Évaluation des risques : Analyse de vastes jeux de données pour la détermination des tendances, la recommandation de plans d'action et, dans certains cas, la prise de mesures précises"
-145,44,1.0.1,aboutSystem1,item4,3,0,"Content generation: Analyzing large data sets to categorize, process, triage, personalize, and serve specific content for specific contexts","Génération de contenu : Analyse de vastes jeux de données pour l'établissement de catégories, le traitement, le triage, la personnalisation et la présentation de contenus adaptés à des contextes particuliers"
-146,44,1.0.1,aboutSystem1,item5,4,0,"Process optimization and workflow automation: Analyzing large data sets to identify any anomalies, cluster patterns, predict outcomes or ways to optimize; and automate specific workflows","Optimisation des processus et automatisation des flux de travail : Analyse de vastes jeux de données pour le recensement d'anomalies ou de modèles de grappes, la prévision des résultats ou de méthodes d'optimisation et l'automatisation de flux de travail particuliers"
-147,44,1.0.1,aboutSystem1,item6,5,0,Other (Specify),Autre (veuillez préciser)
-148,46,1.0.1,aboutSystem3,item1-0,0,0,Your institution,Votre organisation
-149,46,1.0.1,aboutSystem3,item2-0,1,0,Another federal institution,Une autre organisation fédérale
-150,46,1.0.1,aboutSystem3,item3-1,2,1,Another government,Une autre administration publique
-151,46,1.0.1,aboutSystem3,item4-1,3,1,A non-government third party,Un organisme tiers non gouvernemental
-152,50,1.0.1,aboutSystem4,item1-0,0,0,Your institution,Votre organisation
-153,50,1.0.1,aboutSystem4,item2-0,1,0,Another federal institution,Une autre organisation fédérale
-154,50,1.0.1,aboutSystem4,item3-1,2,1,Another government,Une autre administration publique
-155,50,1.0.1,aboutSystem4,item4-1,3,1,A non-government third party,Un organisme tiers non gouvernemental
-156,54,1.0.1,aboutSystem5,item1-0,0,0,Open source,à code source ouvert
-157,54,1.0.1,aboutSystem5,item2-1,1,1,Custom built,conçu sur mesure
-158,54,1.0.1,aboutSystem5,item3-2,2,2,Commercial off the shelf (COTS),disponible sur le marché (COTS)
-159,56,1.0.1,aboutSystem5B,item1-0,0,0,Yes,Oui
-160,56,1.0.1,aboutSystem5B,item2-0,1,0,No,Non
-161,58,1.0.1,aboutSystem6,item1-0,0,0,Yes,Oui
-162,58,1.0.1,aboutSystem6,item2-2,1,2,No,Non
-163,59,1.0.1,aboutSystem7,item1-0,0,0,Yes,Oui
-164,59,1.0.1,aboutSystem7,item2-2,1,2,No,Non
-165,60,1.0.1,aboutSystem8,item1-0,0,0,Yes,Oui
-166,60,1.0.1,aboutSystem8,item2-1,1,1,No,Non
-167,62,1.0.1,aboutSystem9,item1-0,0,0,Yes,Oui
-168,62,1.0.1,aboutSystem9,item2-2,1,2,No,Non
-169,63,1.0.1,aboutSystem10A,item1-0,0,0,Yes,Oui
-170,63,1.0.1,aboutSystem10A,item2-2,1,2,No,Non
-171,64,1.0.1,aboutSystem11,item1-1,0,1,Little to no impact,"faible, voire nulle"
-172,64,1.0.1,aboutSystem11,item2-2,1,2,Moderate impact,modérée
-173,64,1.0.1,aboutSystem11,item3-3,2,3,High impact,élevée
-174,64,1.0.1,aboutSystem11,item4-4,3,4,Very high impact,très élevée
-175,66,1.0.1,aboutAlgorithm1,item1-1,0,1,Yes,Oui
-176,66,1.0.1,aboutAlgorithm1,item2-0,1,0,No,Non
-177,67,1.0.1,aboutAlgorithm2,item1-3,0,3,Yes,Oui
-178,67,1.0.1,aboutAlgorithm2,item2-0,1,0,No,Non
-179,68,1.0.1,aboutAlgorithm3,item1-0,0,0,"Based on rules developed from laws and policy and/or using human expertise (for example, if/then statements)","fondé sur des règles établies en fonction des lois et des politiques ou à l'aide de l'expertise humaine (par exemple, des énoncés de type «si» ou «alors»)"
-180,68,1.0.1,aboutAlgorithm3,item2-1,1,1,"Based on patterns in data identified by the AI model (for example, neural network, deep learning)","fondé sur des modèles de données déterminés par le modèle d'IA (par exemple, réseau neuronal et apprentissage profond)"
-181,69,1.0.1,aboutAlgorithm4,item1-0,0,0,Deterministic (follow precise rules and generate single outcome),déterministe (suit des règles précises et produit un résultat unique) 
-182,69,1.0.1,aboutAlgorithm4,item2-1,1,1,Probabilistic (infer several models to explain data),probabiliste (explique les données en appliquant plusieurs modèles)
-183,70,1.0.1,aboutAlgorithm5,item1-0,0,0,"Discriminative (for example, regression analyses, decision trees)","discriminatif (par exemple, analyses de régression et arbres de décision)"
-184,70,1.0.1,aboutAlgorithm5,item2-1,1,1,"Generative (for example, linear discriminant analysis, naïve Bayes)","génératif (par exemple, analyse discriminante linéaire et classification naïve bayésienne)"
-185,73,1.0.1,aboutAlgorithm8,item1-3,0,3,Yes,Oui
-186,73,1.0.1,aboutAlgorithm8,item2-0,1,0,No,Non
-187,74,1.0.1,aboutAlgorithm8A,item1-0,0,0,Yes,Oui
-188,74,1.0.1,aboutAlgorithm8A,item2-1,1,1,No,Non
-189,75,1.0.1,aboutAlgorithm9,item1-2,0,2,Yes,Oui
-190,75,1.0.1,aboutAlgorithm9,item2-0,1,0,No,Non
-191,77,1.0.1,aboutAlgorithm11,item1-0,0,0,Yes,Oui
-192,77,1.0.1,aboutAlgorithm11,item2-2,1,2,No,Non
-193,81,1.0.1,decisionSector1,item1-1,0,1,"Health-related services (environmental and workplace health, product and food safety, drug regulation)","Services liés à la santé (santé de l'environnement et du milieu de travail, sécurité des produits et des aliments et réglementation des médicaments)"
-194,81,1.0.1,decisionSector1,item2-1,1,1,"Economic interests (grants and contributions, tax benefits, debt collection)","Intérêts économiques (subventions et contributions, avantages fiscaux, recouvrement de dettes) "
-195,81,1.0.1,decisionSector1,item3-1,2,1,"Social assistance (employment insurance, disability or housing benefits, children or seniors programs)","Aide sociale (prestations d'assurance-emploi, d'invalidité ou pour le logement et programmes pour les enfants ou les aînés)"
-196,81,1.0.1,decisionSector1,item4-1,3,1,"Access and mobility (security clearances, border management, immigration)","Accès et mobilité (habitations de sécurité, gestion des frontières, immigration)"
-197,81,1.0.1,decisionSector1,item5-1,4,1,"Licensing and issuance of permits (possession and acquisition licence, export permits, commercial fishing licence)","Accréditation et délivrance de permis (permis de possession et d'acquisition, d'exportation et de pêche commerciale)"
-198,81,1.0.1,decisionSector1,item7-1,5,1,"Employment (recruitment, hiring, promotion, performance evaluation, monitoring, security clearance)","Emploi (recrutement, embauche, promotion, évaluation de rendement, surveillance, habilitation de sécurité)"
-199,81,1.0.1,decisionSector1,item8-1,6,1,Public safety and law enforcement (investigating criminal acts),Sécurité publique et application de la loi (enquêtes sur les actes criminels)
-200,81,1.0.1,decisionSector1,item6-1,7,1,Other (specify),Autre (veuillez préciser)
-201,83,1.0.1,impact30,item1-4,0,4,Full automation (the system will make an administrative decision) ,Automatisation complète (le système prendra une décision administrative)
-202,83,1.0.1,impact30,item2-2,1,2,"Partial automation (the system will contribute to administrative decision-making by supporting an officer with assessments, recommendations, intermediate decisions, or other outputs)","Automatisation partielle (le système contribuera à la prise de décision administrative en fournissant aux fonctionnaires des évaluations, des recommandations, des décisions intermédiaires ou d'autres extrants)"
-203,85,1.0.1,impact3,item1-4,0,4,Yes,Oui
-204,85,1.0.1,impact3,item2-0,1,0,No,Non
-205,87,1.0.1,impact4A,item1-2,0,2,Yes,Oui
-206,87,1.0.1,impact4A,item2-0,1,0,No,Non
-207,90,1.0.1,impact22,item1-2,0,2,Yes,Oui
-208,90,1.0.1,impact22,item2-0,1,0,No,Non
-209,92,1.0.1,impact5,item1-2,0,2,Yes,Oui
-210,92,1.0.1,impact5,item2-0,1,0,No,Non
-211,93,1.0.1,impact6,item1-1,0,1,Reversible,Réversible
-212,93,1.0.1,impact6,item2-2,1,2,Likely reversible,Probablement réversible
-213,93,1.0.1,impact6,item3-3,2,3,Difficult to reverse,Difficile à inverser
-214,93,1.0.1,impact6,item4-4,3,4,Irreversible,Irréversible
-215,94,1.0.1,impact7,item1-1,0,1,Impacts are most likely to be brief,Les incidences risquent fort probablement d'être brèves
-216,94,1.0.1,impact7,item2-2,1,2,"Some impacts may last a matter of months, but some lingering impacts may last longer",Certaines incidences peuvent durer quelques mois ou plus longtemps.
-217,94,1.0.1,impact7,item3-3,2,3,Impacts can last years,Les incidences peuvent durer des années.
-218,94,1.0.1,impact7,item4-4,3,4,Most impacts are perpetual,La plupart des incidences sont sans limite dans le temps.
-219,96,1.0.1,impact9,item1-1,0,1,Little to no impact,Incidence faible ou nulle
-220,96,1.0.1,impact9,item2-2,1,2,Moderate impact,Incidence modérée
-221,96,1.0.1,impact9,item3-3,2,3,High impact,Incidence élevée
-222,96,1.0.1,impact9,item4-4,3,4,Very high impact,Incidence très élevée
-223,98,1.0.1,impact24,item1-1,0,1,Little to no impact,Incidence faible ou nulle
-224,98,1.0.1,impact24,item2-2,1,2,Moderate impact,Incidence modérée
-225,98,1.0.1,impact24,item3-3,2,3,High impact,Incidence élevée
-226,98,1.0.1,impact24,item4-4,3,4,Very high impact,Incidence très élevée
-227,100,1.0.1,impact11,item1-1,0,1,Little to no impact,Incidence faible ou nulle
-228,100,1.0.1,impact11,item2-2,1,2,Moderate impact,Incidence modérée
-229,100,1.0.1,impact11,item3-3,2,3,High impact,Incidence élevée
-230,100,1.0.1,impact11,item4-4,3,4,Very high impact,Incidence très élevée
-231,102,1.0.1,impact13,item1-1,0,1,Little to no impact,Incidence faible ou nulle
-232,102,1.0.1,impact13,item2-2,1,2,Moderate impact,Incidence modérée
-233,102,1.0.1,impact13,item3-3,2,3,High impact,Incidence élevée
-234,102,1.0.1,impact13,item4-4,3,4,Very high impact,Incidence très élevée
-235,104,1.0.1,impact15,item1-1,0,1,Little to no impact,Incidence faible ou nulle
-236,104,1.0.1,impact15,item2-2,1,2,Moderate impact,Incidence modérée
-237,104,1.0.1,impact15,item3-3,2,3,High impact,Incidence élevée
-238,104,1.0.1,impact15,item4-4,3,4,Very high impact,Incidence très élevée
-239,106,1.0.1,impact18,item1-3,0,3,No assessment has been conducted,Aucune évaluation n’a été effectuée.
-240,106,1.0.1,impact18,item2-0,1,0,Assessment conducted; no performance differences identified.,Une évaluation a été effectuée et aucune différence de rendement n’a été relevée.
-241,106,1.0.1,impact18,item3-2,2,2,Assessment conducted; performance differences identified and are justified. Downstream impacts of performance difference have not been considered or addressed.,Une évaluation a été effectuée et les différences de rendement ont été relevées et sont justifiées. Les répercussions en aval de ces différences n’ont pas été prises en compte ou traitées.
-242,106,1.0.1,impact18,item4-2,3,2,Assessment conducted; performance differences identified which are not justified. Downstream impacts of the performance difference considered and addressed.,Une évaluation a été effectuée et les différences de rendement ont été relevées et sont injustifiées. Les répercussions en aval de ces différences ont été prises en compte et traitées.
-243,106,1.0.1,impact18,item5-1,4,1,Assessment conducted; performance differences identified and are justified. Downstream impacts have been considered and addressed.,Une évaluation a été effectuée et les différences de rendement ont été relevées et sont justifiées. Les répercussions en aval de ces différences ont été prises en compte et traitées.
-244,106,1.0.1,impact18,item6-3,5,3,Assessment conducted; performance differences are identified and are not justified. Downstream impacts of the performance differences not considered or addressed.,Une évaluation a été effectuée et les différences de rendement ont été relevées et sont injustifiées. Les répercussions en aval de ces différences n’ont pas été prises en compte ou traitées.
-245,110,1.0.1,impact19I,item1-0,0,0,Yes,Oui
-246,110,1.0.1,impact19I,item2-1,1,1,No,Non
-247,113,1.0.1,impact23,item1-1,0,1,Yes,Oui
-248,113,1.0.1,impact23,item2-0,1,0,No,Non
-249,116,1.0.1,impact26,item1-0,0,0,0 to 25% ,0 à 25 %
-250,116,1.0.1,impact26,item2-0,1,0,26 to 50%,26 % à 50 %
-251,116,1.0.1,impact26,item3-0,2,0,51 to 75%,51 % à 75 %
-252,116,1.0.1,impact26,item4-0,3,0,76 to 99%,76 % à 99 %
-253,116,1.0.1,impact26,item5-0,4,0,100% ,100 %
-254,116,1.0.1,impact26,item6-0,5,0,Unknown,Inconnue
-255,118,1.0.1,impact27,item1-1,0,1,Yes,Oui
-256,118,1.0.1,impact27,item2-0,1,0,No,Non
-257,120,1.0.1,impact28,item1-1,0,1,Little to no impact  ,"faible, voire nulle"
-258,120,1.0.1,impact28,item2-2,1,2,Moderate impact ,modérée 
-259,120,1.0.1,impact28,item3-3,2,3,High impact,élevée 
-260,120,1.0.1,impact28,item4-4,3,4,Very high impact ,très élevée 
-261,122,1.0.1,aboutDataSource1,item1-2,0,2,Yes,Oui
-262,122,1.0.1,aboutDataSource1,item2-0,1,0,No,Non
-263,123,1.0.1,aboutDataSource9,item1-0,0,0,Yes,Oui
-264,123,1.0.1,aboutDataSource9,item2-2,1,2,No,Non
-265,124,1.0.1,aboutDataSource10,item1-2,0,2,Yes,Oui
-266,124,1.0.1,aboutDataSource10,item2-0,1,0,No,Non
-267,125,1.0.1,aboutDataSource11,item1-0,0,0,Yes,Oui
-268,125,1.0.1,aboutDataSource11,item2-1,1,1,No,Non
-269,127,1.0.1,aboutDataSource14,item1-0,0,0,No sharing ,Non 
-270,127,1.0.1,aboutDataSource14,item2-1,1,1,Within your department,"Oui, au sein de votre organisation "
-271,127,1.0.1,aboutDataSource14,item3-1,2,1,With another federal department,"Oui, à une autre organisation fédérale"
-272,127,1.0.1,aboutDataSource14,item4-3,3,3,With a government from another jurisdiction,"Oui, à une autre administration publique "
-273,127,1.0.1,aboutDataSource14,item5-3,4,3,With a third party (private sector/NGO),"Oui, à un tiers (secteur privé/ONG) "
-274,127,1.0.1,aboutDataSource14,item6-1,5,1,Other,Autre
-275,129,1.0.1,aboutDataSource15,item1-0,0,0,Yes,Oui
-276,129,1.0.1,aboutDataSource15,item2-2,1,2,No,Non
-277,129,1.0.1,aboutDataSource15,item3-1,2,1,Unsure,Indéterminé
-278,133,1.0.1,aboutDataSource16,item1-2,0,2,Yes,Oui
-279,133,1.0.1,aboutDataSource16,item2-0,1,0,No,Non
-280,133,1.0.1,aboutDataSource16,item3-1,2,1,Unsure,Indéterminé
-281,137,1.0.1,aboutDataSource2,item1-0,0,0,None,Aucun
-282,137,1.0.1,aboutDataSource2,item2-1,1,1,Protected A,Protégé A
-283,137,1.0.1,aboutDataSource2,item4-3,2,3,Protected B,Protégé B
-284,137,1.0.1,aboutDataSource2,item6-3,3,3,Protected C,Protégé C
-285,137,1.0.1,aboutDataSource2,item3-2,4,2,Confidential,Confidentiel
-286,137,1.0.1,aboutDataSource2,item5-4,5,4,Secret,Secret
-287,137,1.0.1,aboutDataSource2,item7-4,6,4,Top Secret,Très Secret
-288,137,1.0.1,aboutDataSource2,item8-0,7,0,Other,Autre
-289,139,1.0.1,aboutDataSource17,item1-0,0,0,Yes,Oui
-290,139,1.0.1,aboutDataSource17,item2-2,1,2,No,Non
-291,139,1.0.1,aboutDataSource17,item3-0,2,0,Not applicable,Sans objet
-292,143,1.0.1,aboutDataSource3,item1-1,0,1,Federal Government,Le gouvernement fédéral
-293,143,1.0.1,aboutDataSource3,item2-2,1,2,Other Canadian Government (province/territorial/municipal),Une autre administration publique canadienne (provinciale/territoriale/municipale)
-294,143,1.0.1,aboutDataSource3,item3-3,2,3,Private sector / NGO / academia,"Le secteur privé, une ONG ou un organisme universitaire"
-295,144,1.0.1,aboutDataSource4,item1-2,0,2,Yes,Oui
-296,144,1.0.1,aboutDataSource4,item2-0,1,0,No,Non
-297,145,1.0.1,aboutDataSource5,item1-4,0,4,Yes,Oui
-298,145,1.0.1,aboutDataSource5,item2-0,1,0,No,Non
-299,146,1.0.1,aboutDataSource6,item1-4,0,4,Yes,Oui
-300,146,1.0.1,aboutDataSource6,item2-0,1,0,No,Non
-301,147,1.0.1,aboutDataSource7,item1-1,0,1,Your institution,Votre institution
-302,147,1.0.1,aboutDataSource7,item2-2,1,2,Another federal institution,Une autre institution fédérale
-303,147,1.0.1,aboutDataSource7,item3-3,2,3,Another level of government,Autre niveau de gouvernement
-304,147,1.0.1,aboutDataSource7,item4-4,3,4,A foreign government or non-government third party,Un gouvernement étranger ou un tiers non gouvernemental
-305,148,1.0.1,aboutDataSource8,item1-1,0,1,Your institution,Votre institution
-306,148,1.0.1,aboutDataSource8,item2-2,1,2,Another federal institution,Une autre institution fédérale
-307,148,1.0.1,aboutDataSource8,item3-3,2,3,Another level of government,Autre niveau de gouvernement
-308,148,1.0.1,aboutDataSource8,item4-4,3,4,A foreign government or non-government third party,Un gouvernement étranger ou un tiers non gouvernemental
-309,150,1.0.1,aboutDataSourceType1,item1-0,0,0,Yes,Oui
-310,150,1.0.1,aboutDataSourceType1,item2-0,1,0,No,Non
-311,151,1.0.1,aboutDataSourceType2,item1-2,0,2,Audio and text files,Fichiers audio et textuels
-312,151,1.0.1,aboutDataSourceType2,item2-4,1,4,Images and videos,Images et vidéos
-313,152,1.0.1,aboutDataSourceType3,item1-0,0,0,Yes,Oui
-314,152,1.0.1,aboutDataSourceType3,item2-0,1,0,No,Non
-315,154,1.0.1,consultationDesign1,item1-2,0,2,Yes,Oui
-316,154,1.0.1,consultationDesign1,item2-0,1,0,No,Non
-317,155,1.0.1,consultationDesign2,item2,0,0,Strategic Policy and Planning,Politique et planification stratégique
-318,155,1.0.1,consultationDesign2,item3,1,0,Data Governance,Gouvernance des données
-319,155,1.0.1,consultationDesign2,item4,2,0,Program Policy,Politique du programme
-320,155,1.0.1,consultationDesign2,item5,3,0,Legal Services,Services juridiques
-321,155,1.0.1,consultationDesign2,item6,4,0,Access to Information and Privacy,Bureau de l'accès à l'information et de la protection des renseignements personnels
-322,155,1.0.1,consultationDesign2,item7,5,0,Communications services,Services des communications
-323,155,1.0.1,consultationDesign2,item8,6,0,Client Experience / Client Relationship Management,Expérience de la clientèle et gestion de la relation avec celle-ci 
-324,155,1.0.1,consultationDesign2,item10,7,0,Digital Policy,Politique sur le numérique
-325,155,1.0.1,consultationDesign2,item11,8,0,Human Resources,Ressources humaines
-326,155,1.0.1,consultationDesign2,item12,9,0,TBS Office of the Chief Human Resources Officer,Bureau de la dirigeante principale des ressources humaines du SCT
-327,155,1.0.1,consultationDesign2,item13,10,0,TBS Office of the Chief Information Officer,Bureau du dirigeant principal de l'information du SCT
-328,155,1.0.1,consultationDesign2,item14,11,0,Office of the Privacy Commissioner of Canada,Commissariat à la protection de la vie privée du Canada
-329,155,1.0.1,consultationDesign2,item15,12,0,Networks for Equity-seeking Employees,Réseaux pour les employés visés par l'équité
-330,155,1.0.1,consultationDesign2,item16,13,0,Accessibility Working Groups,Groupes de travail sur l'accessibilité
-331,155,1.0.1,consultationDesign2,item17,14,0,2SLGBTQI+ Secretariat,Secrétariat 2ELGBTQI+
-332,155,1.0.1,consultationDesign2,item9,15,0,Other (describe),Autre (décrire)
-333,157,1.0.1,consultationDesign3,item1-2,0,2,Yes,Oui
-334,157,1.0.1,consultationDesign3,item2-0,1,0,No,Non
-335,158,1.0.1,consultationDesign4,item2,0,0,General Public,Grand public
-336,158,1.0.1,consultationDesign4,item7,1,0,Academia,Milieu universitaire
-337,158,1.0.1,consultationDesign4,item8,2,0,Industry,Industrie
-338,158,1.0.1,consultationDesign4,item11,3,0,Bargaining Agents,Agents négociateurs
-339,158,1.0.1,consultationDesign4,item12,4,0,Governments in other Jurisdictions,Gouvernements d'autres administrations
-340,158,1.0.1,consultationDesign4,item13,5,0,International Organizations,Organisations internationales
-341,158,1.0.1,consultationDesign4,item14,6,0,Clients or their Representatives,Clientèle ou les personnes qui la représentent
-342,158,1.0.1,consultationDesign4,item15,7,0,"Indigenous organizations, Elders, and leadership","Organisations, aînés et leadership autochtones "
-343,158,1.0.1,consultationDesign4,item16,8,0,Non-governmental organizations ,Organisations non gouvernementales 
-344,158,1.0.1,consultationDesign4,item19,9,0,Professional associations  ,Associations professionnelles  
-345,158,1.0.1,consultationDesign4,item9,10,0,Other (describe),Autre (décrire)
-346,161,1.0.1,consultationDesign6,item1-3,0,3,Yes,Oui
-347,161,1.0.1,consultationDesign6,item2-0,1,0,No,Non
-348,161,1.0.1,consultationDesign6,item3-0,2,0,Unsure,Je ne sais pas
-349,164,1.0.1,consultationDesign7,item1-3,0,3,Yes,Oui
-350,164,1.0.1,consultationDesign7,item2-0,1,0,No,Non
-351,164,1.0.1,consultationDesign7,item3-0,2,0,Unsure,Je ne sais pas
-352,167,1.0.1,consultationDesign8,item1,0,0,Fairness of outputs,Équité des résultats
-353,167,1.0.1,consultationDesign8,item2,1,0,Transparency of the system,Transparence du système
-354,167,1.0.1,consultationDesign8,item3,2,0,Barriers to access,Obstacles à l'accès
-355,167,1.0.1,consultationDesign8,item4,3,0,Surveillance,Surveillance.
-356,167,1.0.1,consultationDesign8,item5,4,0,Protection of personal information and/or other privacy concerns,Protection des renseignements personnels ou autres préoccupations en la matière
-357,167,1.0.1,consultationDesign8,item6,5,0,Human rights,Droits de la personne
-358,167,1.0.1,consultationDesign8,item7,6,0,Accessibility,Accessibilité
-359,167,1.0.1,consultationDesign8,item8,7,0,Accuracy,Exactitude
-360,167,1.0.1,consultationDesign8,item9,8,0,Other,Autres
-361,170,1.0.1,consultationImplementation1,item1-2,0,2,Yes,Oui
-362,170,1.0.1,consultationImplementation1,item2-0,1,0,No,Non
-363,171,1.0.1,consultationImplementation2,item2,0,0,Strategic Policy and Planning,Politique et planification stratégiques
-364,171,1.0.1,consultationImplementation2,item3,1,0,Data Governance,Gouvernance des données
-365,171,1.0.1,consultationImplementation2,item4,2,0,Program Policy,Politique du programme
-366,171,1.0.1,consultationImplementation2,item5,3,0,Legal Services,Services juridiques
-367,171,1.0.1,consultationImplementation2,item6,4,0,Access to Information and Privacy,Bureau de l'accès à l'information et de la protection des renseignements personnels
-368,171,1.0.1,consultationImplementation2,item7,5,0,Communications services,Services des communications
-369,171,1.0.1,consultationImplementation2,item8,6,0,Client Experience / Client Relationship Management,Expérience de la clientèle et gestion de la relation avec celle-ci 
-370,171,1.0.1,consultationImplementation2,item10,7,0,Digital Policy,Politique sur le numérique
-371,171,1.0.1,consultationImplementation2,item11,8,0,Human Resources,Ressources humaines
-372,171,1.0.1,consultationImplementation2,item12,9,0,TBS Office of the Chief Human Resources Officer,Bureau de la dirigeante principale des ressources humaines du SCT
-373,171,1.0.1,consultationImplementation2,item13,10,0,TBS Office of the Chief Information Officer,Bureau du dirigeant principal de l'information du SCT
-374,171,1.0.1,consultationImplementation2,item14,11,0,Office of the Privacy Commissioner of Canada,Commissariat à la protection de la vie privée du Canada
-375,171,1.0.1,consultationImplementation2,item15,12,0,Networks for Equity-seeking Employees,Réseaux pour les employés visés par l'équité
-376,171,1.0.1,consultationImplementation2,item16,13,0,Accessibility Working Groups,Groupes de travail sur l'accessibilité
-377,171,1.0.1,consultationImplementation2,item17,14,0,2SLGBTQI+ Secretariat,Secrétariat 2ELGBTQI+
-378,171,1.0.1,consultationImplementation2,item9,15,0,Other (describe),Autre (décrire)
-379,173,1.0.1,consultationImplementation3,item1-2,0,2,Yes,Oui
-380,173,1.0.1,consultationImplementation3,item2-0,1,0,No,Non
-381,174,1.0.1,consultationImplementation4,item2,0,0,General Public,Grand public
-382,174,1.0.1,consultationImplementation4,item7,1,0,Academia,Milieu universitaire
-383,174,1.0.1,consultationImplementation4,item8,2,0,Industry,Industrie
-384,174,1.0.1,consultationImplementation4,item11,3,0,Bargaining Agents,Agents négociateurs
-385,174,1.0.1,consultationImplementation4,item12,4,0,Governments in other Jurisdictions,Gouvernements d'autres administrations
-386,174,1.0.1,consultationImplementation4,item13,5,0,International Organizations,Organisations internationales
-387,174,1.0.1,consultationImplementation4,item14,6,0,Clients or their Representatives,Clientèle ou les personnes qui la représentent
-388,174,1.0.1,consultationImplementation4,item15,7,0,"Indigenous organizations, Elders, and leadership","Organisations, aînés et leadership autochtones "
-389,174,1.0.1,consultationImplementation4,item16,8,0,Non-governmental organizations ,Organisations non gouvernementales 
-390,174,1.0.1,consultationImplementation4,item19,9,0,Professional associations  ,Associations professionnelles  
-391,174,1.0.1,consultationImplementation4,item9,10,0,Other (describe),Autre (décrire)
-392,177,1.0.1,consultationImplementation6,item1-3,0,3,Yes,Oui
-393,177,1.0.1,consultationImplementation6,item2-0,1,0,No,Non
-394,177,1.0.1,consultationImplementation6,item3-0,2,0,Unsure,Je ne sais pas
-395,180,1.0.1,consultationImplementation7,item1-3,0,3,Yes,Oui
-396,180,1.0.1,consultationImplementation7,item2-0,1,0,No,Non
-397,180,1.0.1,consultationImplementation7,item3-0,2,0,Unsure,Je ne sais pas
-398,183,1.0.1,consultationImplementation8,item1,0,0,Fairness of outputs,Équité des résultats
-399,183,1.0.1,consultationImplementation8,item2,1,0,Transparency of the system,Transparence du système
-400,183,1.0.1,consultationImplementation8,item3,2,0,Barriers to access,Obstacles à l'accès
-401,183,1.0.1,consultationImplementation8,item4,3,0,Surveillance,Surveillance.
-402,183,1.0.1,consultationImplementation8,item5,4,0,Protection of personal information and/or other privacy concerns,Protection des renseignements personnels ou autres préoccupations en la matière
-403,183,1.0.1,consultationImplementation8,item6,5,0,Human rights,Droits de la personne
-404,183,1.0.1,consultationImplementation8,item7,6,0,Accessibility,Accessibilité
-405,183,1.0.1,consultationImplementation8,item8,7,0,Accuracy,Exactitude
-406,183,1.0.1,consultationImplementation8,item9,8,0,Other,Autres
-407,186,1.0.1,dataQualityDesign1,item1-3,0,3,Yes,Oui
-408,186,1.0.1,dataQualityDesign1,item2-0,1,0,No,Non
-409,187,1.0.1,dataQualityDesign2,item1-1,0,1,Yes,Oui
-410,187,1.0.1,dataQualityDesign2,item2-0,1,0,No,Non
-411,189,1.0.1,dataQualityDesign3,item1-1,0,1,Yes,Oui
-412,189,1.0.1,dataQualityDesign3,item2-0,1,0,No,Non
-413,190,1.0.1,dataQualityDesign4,item1-1,0,1,Yes,Oui
-414,190,1.0.1,dataQualityDesign4,item2-0,1,0,No,Non
-415,192,1.0.1,dataQualityDesign5,item1-2,0,2,Yes,Oui
-416,192,1.0.1,dataQualityDesign5,item2-0,1,0,No,Non
-417,192,1.0.1,dataQualityDesign5,item3-1,2,1,Not applicable,Sans objet
-418,194,1.0.1,dataQualityDesign7,item1-1,0,1,Yes,Oui
-419,194,1.0.1,dataQualityDesign7,item2-0,1,0,No,Non
-420,196,1.0.1,dataQualityDesign8,item1-2,0,2,Yes,Oui
-421,196,1.0.1,dataQualityDesign8,item2-0,1,0,No,Non
-422,197,1.0.1,dataQualityDesign9,item1-1,0,1,Yes,Oui
-423,197,1.0.1,dataQualityDesign9,item2-0,1,0,No,Non
-424,199,1.0.1,dataQualityDesign10,item1-2,0,2,Yes,Oui
-425,199,1.0.1,dataQualityDesign10,item2-0,1,0,No,Non
-426,200,1.0.1,dataQualityImplementation1,item1-3,0,3,Yes,Oui
-427,200,1.0.1,dataQualityImplementation1,item2-0,1,0,No,Non
-428,201,1.0.1,dataQualityImplementation2,item1-1,0,1,Yes,Oui
-429,201,1.0.1,dataQualityImplementation2,item2-0,1,0,No,Non
-430,203,1.0.1,dataQualityImplementation3,item1-1,0,1,Yes,Oui
-431,203,1.0.1,dataQualityImplementation3,item2-0,1,0,No,Non
-432,204,1.0.1,dataQualityImplementation4,item1-1,0,1,Yes,Oui
-433,204,1.0.1,dataQualityImplementation4,item2-0,1,0,No,Non
-434,206,1.0.1,dataQualityImplementation5,item1-2,0,2,Yes,Oui
-435,206,1.0.1,dataQualityImplementation5,item2-0,1,0,No,Non
-436,206,1.0.1,dataQualityImplementation5,item3-1,2,1,Not applicable,Sans objet
-437,208,1.0.1,dataQualityImplementation7,item1-1,0,1,Yes,Oui
-438,208,1.0.1,dataQualityImplementation7,item2-0,1,0,No,Non
-439,210,1.0.1,dataQualityImplementation8,item1-2,0,2,Yes,Oui
-440,210,1.0.1,dataQualityImplementation8,item2-0,1,0,No,Non
-441,211,1.0.1,dataQualityImplementation9,item1-1,0,1,Yes,Oui
-442,211,1.0.1,dataQualityImplementation9,item2-0,1,0,No,Non
-443,213,1.0.1,dataQualityImplementation10,item1-2,0,2,Yes,Oui
-444,213,1.0.1,dataQualityImplementation10,item2-0,1,0,No,Non
-445,214,1.0.1,fairnessDesign1,item1-1,0,1,Yes,Oui
-446,214,1.0.1,fairnessDesign1,item2-0,1,0,No,Non
-447,215,1.0.1,fairnessDesign1A,item1-1,0,1,Yes,Oui
-448,215,1.0.1,fairnessDesign1A,item2-0,1,0,No,Non
-449,216,1.0.1,fairnessDesign2,item1-2,0,2,Yes,Oui
-450,216,1.0.1,fairnessDesign2,item2-0,1,0,No,Non
-451,217,1.0.1,fairnessDesign3,item1-2,0,2,Yes,Oui
-452,217,1.0.1,fairnessDesign3,item2-0,1,0,No,Non
-453,218,1.0.1,fairnessDesign4,item1-2,0,2,Yes,Oui
-454,218,1.0.1,fairnessDesign4,item2-0,1,0,No,Non
-455,219,1.0.1,fairnessDesign5,item1-2,0,2,Yes,Oui
-456,219,1.0.1,fairnessDesign5,item2-0,1,0,No,Non
-457,220,1.0.1,fairnessDesign7,item1-1,0,1,Yes,Oui
-458,220,1.0.1,fairnessDesign7,item2-0,1,0,No,Non
-459,221,1.0.1,fairnessDesign10,item1-2,0,2,Yes,Oui
-460,221,1.0.1,fairnessDesign10,item2-0,1,0,No,Non
-461,222,1.0.1,fairnessDesign8,item1-2,0,2,Yes,Oui
-462,222,1.0.1,fairnessDesign8,item2-0,1,0,No,Non
-463,223,1.0.1,fairnessDesign9,item1-1,0,1,Yes,Oui
-464,223,1.0.1,fairnessDesign9,item2-0,1,0,No,Non
-465,224,1.0.1,fairnessDesign12,item1-2,0,2,Yes,Oui
-466,224,1.0.1,fairnessDesign12,item2-0,1,0,No,Non
-467,227,1.0.1,fairnessDesign13,item1-2,0,2,Yes,Oui
-468,227,1.0.1,fairnessDesign13,item2-0,1,0,No,Non
-469,229,1.0.1,fairnessDesign16,item1-2,0,2,Yes,Oui
-470,229,1.0.1,fairnessDesign16,item2-0,1,0,No,Non
-471,230,1.0.1,fairnessDesign17,item1-2,0,2,Yes,Oui
-472,230,1.0.1,fairnessDesign17,item2-0,1,0,No,Non
-473,230,1.0.1,fairnessDesign17,item3-0,2,0,Not applicable,Sans objet 
-474,231,1.0.1,fairnessDesign18,item1-2,0,2,Yes,Oui
-475,231,1.0.1,fairnessDesign18,item2-0,1,0,No,Non
-476,233,1.0.1,fairnessDesign19,item1-2,0,2,Yes,Oui
-477,233,1.0.1,fairnessDesign19,item2-0,1,0,No,Non
-478,234,1.0.1,fairnessDesign20,item1-2,0,2,Yes,Oui
-479,234,1.0.1,fairnessDesign20,item2-0,1,0,No,Non
-480,235,1.0.1,fairnessDesign21,item1-1,0,1,Clear time frame or service standards for timeliness ,Des délais clairs ou des normes de service en matière de rapidité d'exécution ont été établis 
-481,235,1.0.1,fairnessDesign21,item2-1,1,1,Clients are provided with adequate information about the decision-making process and have the opportunity to meaningfully participate,La clientèle reçoit toute l'information dont elle a besoin sur le processus décisionnel et a la possibilité d'y participer activement
-482,235,1.0.1,fairnessDesign21,item3-1,2,1,Clients are provided with all documents and information in which the administrative decision was based ,La clientèle reçoit tous les documents et l'information sur lesquels reposent les décisions administratives 
-483,235,1.0.1,fairnessDesign21,item4-1,3,1,Mechanism for assessing and responding to client feedback ,Un mécanisme permettant l'analyse et la prise en compte des commentaires de la clientèle a été mis en place
-484,235,1.0.1,fairnessDesign21,item5-1,4,1,Other,Autre
-485,237,1.0.1,fairnessDesign22,item1-2,0,2,Yes,Oui
-486,237,1.0.1,fairnessDesign22,item2-0,1,0,No,Non
-487,238,1.0.1,fairnessDesign22A,item1-2,0,2,Yes,Oui
-488,238,1.0.1,fairnessDesign22A,item2-0,1,0,No,Non
-489,239,1.0.1,fairnessDesign23,item1-2,0,2,Yes,Oui
-490,239,1.0.1,fairnessDesign23,item2-0,1,0,No,Non
-491,240,1.0.1,fairnessDesign24,item1-2,0,2,Yes,Oui
-492,240,1.0.1,fairnessDesign24,item2-0,1,0,No,Non
-493,241,1.0.1,fairnessDesign24A,item1-1,0,1,Yes,Oui
-494,241,1.0.1,fairnessDesign24A,item2-0,1,0,No,Non
-495,244,1.0.1,fairnessImplementation1,item1-1,0,1,Yes,Oui
-496,244,1.0.1,fairnessImplementation1,item2-0,1,0,No,Non
-497,245,1.0.1,fairnessImplementation1A,item1-1,0,1,Yes,Oui
-498,245,1.0.1,fairnessImplementation1A,item2-0,1,0,No,Non
-499,246,1.0.1,fairnessImplementation2,item1-2,0,2,Yes,Oui
-500,246,1.0.1,fairnessImplementation2,item2-0,1,0,No,Non
-501,247,1.0.1,fairnessImplementation3,item1-2,0,2,Yes,Oui
-502,247,1.0.1,fairnessImplementation3,item2-0,1,0,No,Non
-503,248,1.0.1,fairnessImplementation4,item1-2,0,2,Yes,Oui
-504,248,1.0.1,fairnessImplementation4,item2-0,1,0,No,Non
-505,249,1.0.1,fairnessImplementation5,item1-2,0,2,Yes,Oui
-506,249,1.0.1,fairnessImplementation5,item2-0,1,0,No,Non
-507,250,1.0.1,fairnessImplementation7,item1-1,0,1,Yes,Oui
-508,250,1.0.1,fairnessImplementation7,item2-0,1,0,No,Non
-509,251,1.0.1,fairnessImplementation10,item1-2,0,2,Yes,Oui
-510,251,1.0.1,fairnessImplementation10,item2-0,1,0,No,Non
-511,252,1.0.1,fairnessImplementation8,item1-2,0,2,Yes,Oui
-512,252,1.0.1,fairnessImplementation8,item2-0,1,0,No,Non
-513,253,1.0.1,fairnessImplementation9,item1-1,0,1,Yes,Oui
-514,253,1.0.1,fairnessImplementation9,item2-0,1,0,No,Non
-515,254,1.0.1,fairnessImplementation12,item1-2,0,2,Yes,Oui
-516,254,1.0.1,fairnessImplementation12,item2-0,1,0,No,Non
-517,257,1.0.1,fairnessImplementation13,item1-2,0,2,Yes,Oui
-518,257,1.0.1,fairnessImplementation13,item2-0,1,0,No,Non
-519,259,1.0.1,fairnessImplementation16,item1-2,0,2,Yes,Oui
-520,259,1.0.1,fairnessImplementation16,item2-0,1,0,No,Non
-521,260,1.0.1,fairnessImplementation17,item1-2,0,2,Yes,Oui
-522,260,1.0.1,fairnessImplementation17,item2-0,1,0,No,Non
-523,260,1.0.1,fairnessImplementation17,item3-0,2,0,Not applicable,Sans objet 
-524,261,1.0.1,fairnessImplementation18,item1-2,0,2,Yes,Oui
-525,261,1.0.1,fairnessImplementation18,item2-0,1,0,No,Non
-526,263,1.0.1,fairnessImplementation19,item1-2,0,2,Yes,Oui
-527,263,1.0.1,fairnessImplementation19,item2-0,1,0,No,Non
-528,264,1.0.1,fairnessImplementation20,item1-2,0,2,Yes,Oui
-529,264,1.0.1,fairnessImplementation20,item2-0,1,0,No,Non
-530,265,1.0.1,fairnessImplementation21,item1-1,0,1,Clear time frame or service standards for timeliness ,Des délais clairs ou des normes de service en matière de rapidité d'exécution ont été établis 
-531,265,1.0.1,fairnessImplementation21,item2-1,1,1,Clients are provided with adequate information about the decision-making process and have the opportunity to meaningfully participate,La clientèle reçoit toute l'information dont elle a besoin sur le processus décisionnel et a la possibilité d'y participer activement
-532,265,1.0.1,fairnessImplementation21,item3-1,2,1,Clients are provided with all documents and information in which the administrative decision was based ,La clientèle reçoit tous les documents et l'information sur lesquels reposent les décisions administratives 
-533,265,1.0.1,fairnessImplementation21,item4-1,3,1,Mechanism for assessing and responding to client feedback ,Un mécanisme permettant l'analyse et la prise en compte des commentaires de la clientèle a été mis en place
-534,265,1.0.1,fairnessImplementation21,item5-1,4,1,Other,Autre
-535,267,1.0.1,fairnessImplementation22,item1-2,0,2,Yes,Oui
-536,267,1.0.1,fairnessImplementation22,item2-0,1,0,No,Non
-537,268,1.0.1,fairnessImplementation22A,item1-2,0,2,Yes,Oui
-538,268,1.0.1,fairnessImplementation22A,item2-0,1,0,No,Non
-539,269,1.0.1,fairnessImplementation23,item1-2,0,2,Yes,Oui
-540,269,1.0.1,fairnessImplementation23,item2-0,1,0,No,Non
-541,270,1.0.1,fairnessImplementation24,item1-2,0,2,Yes,Oui
-542,270,1.0.1,fairnessImplementation24,item2-0,1,0,No,Non
-543,271,1.0.1,fairnessImplementation24A,item1-1,0,1,Yes,Oui
-544,271,1.0.1,fairnessImplementation24A,item2-0,1,0,No,Non
-545,274,1.0.1,privacyDesign1,item1-2,0,2,Yes,Oui
-546,274,1.0.1,privacyDesign1,item2-0,1,0,No,Non
-547,277,1.0.1,privacyDesign2,item1-2,0,2,Yes,Oui
-548,277,1.0.1,privacyDesign2,item2-0,1,0,No,Non
-549,279,1.0.1,privacyDesign9,item1-2,0,2,Yes,Oui
-550,279,1.0.1,privacyDesign9,item2-0,1,0,No,Non
-551,281,1.0.1,privacyDesign3,item1-1,0,1,Yes,Oui
-552,281,1.0.1,privacyDesign3,item2-0,1,0,No,Non
-553,282,1.0.1,privacyDesign4,item1-1,0,1,Yes,Oui
-554,282,1.0.1,privacyDesign4,item2-0,1,0,No,Non
-555,283,1.0.1,privacyDesign7,item1-1,0,1,Yes,Oui
-556,283,1.0.1,privacyDesign7,item2-0,1,0,No,Non
-557,285,1.0.1,privacyImplementation1,item1-2,0,2,Yes,Oui
-558,285,1.0.1,privacyImplementation1,item2-0,1,0,No,Non
-559,288,1.0.1,privacyImplementation2,item1-2,0,2,Yes,Oui
-560,288,1.0.1,privacyImplementation2,item2-0,1,0,No,Non
-561,290,1.0.1,privacyImplementation9,item1-2,0,2,Yes,Oui
-562,290,1.0.1,privacyImplementation9,item2-0,1,0,No,Non
-563,292,1.0.1,privacyImplementation3,item1-1,0,1,Yes,Oui
-564,292,1.0.1,privacyImplementation3,item2-0,1,0,No,Non
-565,293,1.0.1,privacyImplementation4,item1-1,0,1,Yes,Oui
-566,293,1.0.1,privacyImplementation4,item2-0,1,0,No,Non
-567,294,1.0.1,privacyImplementation7,item1-1,0,1,Yes,Oui
-568,294,1.0.1,privacyImplementation7,item2-0,1,0,No,Non
+103,5,1.0.1,projectDetailsDepartment-NS,194,102,0,National Capital Commission,Commission de la capitale nationale
+104,12,1.0.1,projectDetailsPhase,item1,0,0,Design,Conception
+105,12,1.0.1,projectDetailsPhase,item2,1,0,Implementation,Mise en oeuvre
+106,14,1.0.1,businessDrivers1,item1,0,0,Reduce existing backlog of work or cases,Arriéré de travail ou de cas existant
+107,14,1.0.1,businessDrivers1,item2,1,0,Improve overall quality of decisions,Amélioration de la qualité générale des décisions
+108,14,1.0.1,businessDrivers1,item3,2,0,Lower transaction costs of an existing program,Réduction des coûts de transaction d'un programme existant
+109,14,1.0.1,businessDrivers1,item4,3,0,Perform tasks that humans could not accomplish in a reasonable period of time,Exécution par le système de tâches qu'une personne n'est pas en mesure d'accomplir dans un délai raisonnable
+110,14,1.0.1,businessDrivers1,item5,4,0,Use innovative approaches,Utilisation d'approches novatrices
+111,14,1.0.1,businessDrivers1,item6,5,0,Other (specify),Autre (veuillez préciser)
+112,18,1.0.1,businessDrivers5,item1-2,0,2,Slightly effective,Légèrement efficace
+113,18,1.0.1,businessDrivers5,item2-1,1,1,Moderately effective,Modérément efficace
+114,18,1.0.1,businessDrivers5,item3-0,2,0,Very effective,Très efficace
+115,26,1.0.1,businessDrivers9,item1-0,0,0,Yes,Oui
+116,26,1.0.1,businessDrivers9,item2-1,1,1,No,Non
+117,28,1.0.1,businessDrivers11,item1-2,0,2,Service cannot be delivered at all,La prestation du service serait impossible
+118,28,1.0.1,businessDrivers11,item2-0,1,0,Service cannot be delivered in a timely or efficient manner,La prestation du service ne pourrait pas être effectuée en temps voulu ou de manière efficace
+119,28,1.0.1,businessDrivers11,item3-0,2,0,Service costs are too high,Les coûts du service seraient trop élevés
+120,28,1.0.1,businessDrivers11,item4-0,3,0,Service quality is not as high,La qualité du service ne serait pas aussi élevée
+121,28,1.0.1,businessDrivers11,item5-0,4,0,Service delivery cannot achieve performance targets,Les objectifs de rendement liés à la prestation du service ne pourraient pas être atteints
+122,28,1.0.1,businessDrivers11,item6-0,5,0,Other (specify),Autre (veuillez préciser)
+123,30,1.0.1,riskProfile1,item1-3,0,3,Yes,Oui
+124,30,1.0.1,riskProfile1,item2-0,1,0,No,Non
+125,31,1.0.1,riskProfile2,item1-3,0,3,Yes,Oui
+126,31,1.0.1,riskProfile2,item2-0,1,0,No,Non
+127,33,1.0.1,riskProfile3,item1-1,0,1,Yes,Oui
+128,33,1.0.1,riskProfile3,item2-0,1,0,No,Non
+129,35,1.0.1,riskProfile4,item1-0,0,0,"Assessment has been conducted, and no barriers were identified.",Une évaluation a été effectuée et aucune difficulté n’a été cernée.
+130,35,1.0.1,riskProfile4,item2-0,1,0,"Assessment has been conducted, barriers were identified, and measures are in place or planned to remove or prevent them.","Une évaluation a été effectuée, des difficultés ont été cernées et des mesures sont en place ou prévues pour les éliminer ou les prévenir."
+131,35,1.0.1,riskProfile4,item3-4,2,4,"Assessment was conducted, barriers were identified, and no measures were put in place or planned to remove or prevent them.","Une évaluation a été effectuée, des difficultés ont été cernées et aucune mesure n’a été mise en place ou n’est prévue pour les éliminer ou les prévenir."
+132,35,1.0.1,riskProfile4,item4-4,3,4,No assessment has been conducted.,Aucune évaluation n’a été effectuée.
+133,37,1.0.1,riskProfile7,item1-3,0,3,Yes,Oui
+134,37,1.0.1,riskProfile7,item2-0,1,0,No,Non
+135,38,1.0.1,riskProfile8,item1-1,0,1,Yes,Oui
+136,38,1.0.1,riskProfile8,item2-0,1,0,No,Non
+137,40,1.0.1,riskProfile9,item1-0,0,0,Yes,Oui
+138,40,1.0.1,riskProfile9,item2-0,1,0,No,Non
+139,41,1.0.1,riskProfile10,item1-0,0,0,Yes,Oui
+140,41,1.0.1,riskProfile10,item2-0,1,0,No,Non
+141,42,1.0.1,projectAuthority1,item1-2,0,2,Yes,Oui
+142,42,1.0.1,projectAuthority1,item2-0,1,0,No,Non
+143,44,1.0.1,aboutSystem1,item1,0,0,"Image and object recognition: Analyzing large data sets to automate the recognition, classification, and context associated with an image or object","Reconnaissance d'images et d'objets : Analyse de vastes jeux de données pour l'automatisation de la reconnaissance, de la classification et du contexte associés à une image ou à un objet"
+144,44,1.0.1,aboutSystem1,item2,1,0,"Text and speech analysis: Analyzing large data sets to recognize, process, and categorize text, speech and voice, and make recommendations based on the categorization","Analyse du texte et de la parole : Analyse de vastes jeux de données pour la reconnaissance, le traitement et la catégorisation de textes, de la parole et de la voix, ainsi que la formulation de recommandations fondées sur la catégorisation"
+145,44,1.0.1,aboutSystem1,item3,2,0,Risk assessment: Analyzing large data sets to identify patterns and recommend courses of action and in some cases trigger specific actions,"Évaluation des risques : Analyse de vastes jeux de données pour la détermination des tendances, la recommandation de plans d'action et, dans certains cas, la prise de mesures précises"
+146,44,1.0.1,aboutSystem1,item4,3,0,"Content generation: Analyzing large data sets to categorize, process, triage, personalize, and serve specific content for specific contexts","Génération de contenu : Analyse de vastes jeux de données pour l'établissement de catégories, le traitement, le triage, la personnalisation et la présentation de contenus adaptés à des contextes particuliers"
+147,44,1.0.1,aboutSystem1,item5,4,0,"Process optimization and workflow automation: Analyzing large data sets to identify any anomalies, cluster patterns, predict outcomes or ways to optimize; and automate specific workflows","Optimisation des processus et automatisation des flux de travail : Analyse de vastes jeux de données pour le recensement d'anomalies ou de modèles de grappes, la prévision des résultats ou de méthodes d'optimisation et l'automatisation de flux de travail particuliers"
+148,44,1.0.1,aboutSystem1,item6,5,0,Other (Specify),Autre (veuillez préciser)
+149,46,1.0.1,aboutSystem3,item1-0,0,0,Your institution,Votre organisation
+150,46,1.0.1,aboutSystem3,item2-0,1,0,Another federal institution,Une autre organisation fédérale
+151,46,1.0.1,aboutSystem3,item3-1,2,1,Another government,Une autre administration publique
+152,46,1.0.1,aboutSystem3,item4-1,3,1,A non-government third party,Un organisme tiers non gouvernemental
+153,50,1.0.1,aboutSystem4,item1-0,0,0,Your institution,Votre organisation
+154,50,1.0.1,aboutSystem4,item2-0,1,0,Another federal institution,Une autre organisation fédérale
+155,50,1.0.1,aboutSystem4,item3-1,2,1,Another government,Une autre administration publique
+156,50,1.0.1,aboutSystem4,item4-1,3,1,A non-government third party,Un organisme tiers non gouvernemental
+157,54,1.0.1,aboutSystem5,item1-0,0,0,Open source,à code source ouvert
+158,54,1.0.1,aboutSystem5,item2-1,1,1,Custom built,conçu sur mesure
+159,54,1.0.1,aboutSystem5,item3-2,2,2,Commercial off the shelf (COTS),disponible sur le marché (COTS)
+160,56,1.0.1,aboutSystem5B,item1-0,0,0,Yes,Oui
+161,56,1.0.1,aboutSystem5B,item2-0,1,0,No,Non
+162,58,1.0.1,aboutSystem6,item1-0,0,0,Yes,Oui
+163,58,1.0.1,aboutSystem6,item2-2,1,2,No,Non
+164,59,1.0.1,aboutSystem7,item1-0,0,0,Yes,Oui
+165,59,1.0.1,aboutSystem7,item2-2,1,2,No,Non
+166,60,1.0.1,aboutSystem8,item1-0,0,0,Yes,Oui
+167,60,1.0.1,aboutSystem8,item2-1,1,1,No,Non
+168,62,1.0.1,aboutSystem9,item1-0,0,0,Yes,Oui
+169,62,1.0.1,aboutSystem9,item2-2,1,2,No,Non
+170,63,1.0.1,aboutSystem10A,item1-0,0,0,Yes,Oui
+171,63,1.0.1,aboutSystem10A,item2-2,1,2,No,Non
+172,64,1.0.1,aboutSystem11,item1-1,0,1,Little to no impact,"faible, voire nulle"
+173,64,1.0.1,aboutSystem11,item2-2,1,2,Moderate impact,modérée
+174,64,1.0.1,aboutSystem11,item3-3,2,3,High impact,élevée
+175,64,1.0.1,aboutSystem11,item4-4,3,4,Very high impact,très élevée
+176,66,1.0.1,aboutAlgorithm1,item1-1,0,1,Yes,Oui
+177,66,1.0.1,aboutAlgorithm1,item2-0,1,0,No,Non
+178,67,1.0.1,aboutAlgorithm2,item1-3,0,3,Yes,Oui
+179,67,1.0.1,aboutAlgorithm2,item2-0,1,0,No,Non
+180,68,1.0.1,aboutAlgorithm3,item1-0,0,0,"Based on rules developed from laws and policy and/or using human expertise (for example, if/then statements)","fondé sur des règles établies en fonction des lois et des politiques ou à l'aide de l'expertise humaine (par exemple, des énoncés de type «si» ou «alors»)"
+181,68,1.0.1,aboutAlgorithm3,item2-1,1,1,"Based on patterns in data identified by the AI model (for example, neural network, deep learning)","fondé sur des modèles de données déterminés par le modèle d'IA (par exemple, réseau neuronal et apprentissage profond)"
+182,69,1.0.1,aboutAlgorithm4,item1-0,0,0,Deterministic (follow precise rules and generate single outcome),déterministe (suit des règles précises et produit un résultat unique) 
+183,69,1.0.1,aboutAlgorithm4,item2-1,1,1,Probabilistic (infer several models to explain data),probabiliste (explique les données en appliquant plusieurs modèles)
+184,70,1.0.1,aboutAlgorithm5,item1-0,0,0,"Discriminative (for example, regression analyses, decision trees)","discriminatif (par exemple, analyses de régression et arbres de décision)"
+185,70,1.0.1,aboutAlgorithm5,item2-1,1,1,"Generative (for example, linear discriminant analysis, naïve Bayes)","génératif (par exemple, analyse discriminante linéaire et classification naïve bayésienne)"
+186,73,1.0.1,aboutAlgorithm8,item1-3,0,3,Yes,Oui
+187,73,1.0.1,aboutAlgorithm8,item2-0,1,0,No,Non
+188,74,1.0.1,aboutAlgorithm8A,item1-0,0,0,Yes,Oui
+189,74,1.0.1,aboutAlgorithm8A,item2-1,1,1,No,Non
+190,75,1.0.1,aboutAlgorithm9,item1-2,0,2,Yes,Oui
+191,75,1.0.1,aboutAlgorithm9,item2-0,1,0,No,Non
+192,77,1.0.1,aboutAlgorithm11,item1-0,0,0,Yes,Oui
+193,77,1.0.1,aboutAlgorithm11,item2-2,1,2,No,Non
+194,81,1.0.1,decisionSector1,item1-1,0,1,"Health-related services (environmental and workplace health, product and food safety, drug regulation)","Services liés à la santé (santé de l'environnement et du milieu de travail, sécurité des produits et des aliments et réglementation des médicaments)"
+195,81,1.0.1,decisionSector1,item2-1,1,1,"Economic interests (grants and contributions, tax benefits, debt collection)","Intérêts économiques (subventions et contributions, avantages fiscaux, recouvrement de dettes) "
+196,81,1.0.1,decisionSector1,item3-1,2,1,"Social assistance (employment insurance, disability or housing benefits, children or seniors programs)","Aide sociale (prestations d'assurance-emploi, d'invalidité ou pour le logement et programmes pour les enfants ou les aînés)"
+197,81,1.0.1,decisionSector1,item4-1,3,1,"Access and mobility (security clearances, border management, immigration)","Accès et mobilité (habitations de sécurité, gestion des frontières, immigration)"
+198,81,1.0.1,decisionSector1,item5-1,4,1,"Licensing and issuance of permits (possession and acquisition licence, export permits, commercial fishing licence)","Accréditation et délivrance de permis (permis de possession et d'acquisition, d'exportation et de pêche commerciale)"
+199,81,1.0.1,decisionSector1,item7-1,5,1,"Employment (recruitment, hiring, promotion, performance evaluation, monitoring, security clearance)","Emploi (recrutement, embauche, promotion, évaluation de rendement, surveillance, habilitation de sécurité)"
+200,81,1.0.1,decisionSector1,item8-1,6,1,Public safety and law enforcement (investigating criminal acts),Sécurité publique et application de la loi (enquêtes sur les actes criminels)
+201,81,1.0.1,decisionSector1,item6-1,7,1,Other (specify),Autre (veuillez préciser)
+202,83,1.0.1,impact30,item1-4,0,4,Full automation (the system will make an administrative decision) ,Automatisation complète (le système prendra une décision administrative)
+203,83,1.0.1,impact30,item2-2,1,2,"Partial automation (the system will contribute to administrative decision-making by supporting an officer with assessments, recommendations, intermediate decisions, or other outputs)","Automatisation partielle (le système contribuera à la prise de décision administrative en fournissant aux fonctionnaires des évaluations, des recommandations, des décisions intermédiaires ou d'autres extrants)"
+204,85,1.0.1,impact3,item1-4,0,4,Yes,Oui
+205,85,1.0.1,impact3,item2-0,1,0,No,Non
+206,87,1.0.1,impact4A,item1-2,0,2,Yes,Oui
+207,87,1.0.1,impact4A,item2-0,1,0,No,Non
+208,90,1.0.1,impact22,item1-2,0,2,Yes,Oui
+209,90,1.0.1,impact22,item2-0,1,0,No,Non
+210,92,1.0.1,impact5,item1-2,0,2,Yes,Oui
+211,92,1.0.1,impact5,item2-0,1,0,No,Non
+212,93,1.0.1,impact6,item1-1,0,1,Reversible,Réversible
+213,93,1.0.1,impact6,item2-2,1,2,Likely reversible,Probablement réversible
+214,93,1.0.1,impact6,item3-3,2,3,Difficult to reverse,Difficile à inverser
+215,93,1.0.1,impact6,item4-4,3,4,Irreversible,Irréversible
+216,94,1.0.1,impact7,item1-1,0,1,Impacts are most likely to be brief,Les incidences risquent fort probablement d'être brèves
+217,94,1.0.1,impact7,item2-2,1,2,"Some impacts may last a matter of months, but some lingering impacts may last longer",Certaines incidences peuvent durer quelques mois ou plus longtemps.
+218,94,1.0.1,impact7,item3-3,2,3,Impacts can last years,Les incidences peuvent durer des années.
+219,94,1.0.1,impact7,item4-4,3,4,Most impacts are perpetual,La plupart des incidences sont sans limite dans le temps.
+220,96,1.0.1,impact9,item1-1,0,1,Little to no impact,Incidence faible ou nulle
+221,96,1.0.1,impact9,item2-2,1,2,Moderate impact,Incidence modérée
+222,96,1.0.1,impact9,item3-3,2,3,High impact,Incidence élevée
+223,96,1.0.1,impact9,item4-4,3,4,Very high impact,Incidence très élevée
+224,98,1.0.1,impact24,item1-1,0,1,Little to no impact,Incidence faible ou nulle
+225,98,1.0.1,impact24,item2-2,1,2,Moderate impact,Incidence modérée
+226,98,1.0.1,impact24,item3-3,2,3,High impact,Incidence élevée
+227,98,1.0.1,impact24,item4-4,3,4,Very high impact,Incidence très élevée
+228,100,1.0.1,impact11,item1-1,0,1,Little to no impact,Incidence faible ou nulle
+229,100,1.0.1,impact11,item2-2,1,2,Moderate impact,Incidence modérée
+230,100,1.0.1,impact11,item3-3,2,3,High impact,Incidence élevée
+231,100,1.0.1,impact11,item4-4,3,4,Very high impact,Incidence très élevée
+232,102,1.0.1,impact13,item1-1,0,1,Little to no impact,Incidence faible ou nulle
+233,102,1.0.1,impact13,item2-2,1,2,Moderate impact,Incidence modérée
+234,102,1.0.1,impact13,item3-3,2,3,High impact,Incidence élevée
+235,102,1.0.1,impact13,item4-4,3,4,Very high impact,Incidence très élevée
+236,104,1.0.1,impact15,item1-1,0,1,Little to no impact,Incidence faible ou nulle
+237,104,1.0.1,impact15,item2-2,1,2,Moderate impact,Incidence modérée
+238,104,1.0.1,impact15,item3-3,2,3,High impact,Incidence élevée
+239,104,1.0.1,impact15,item4-4,3,4,Very high impact,Incidence très élevée
+240,106,1.0.1,impact18,item1-3,0,3,No assessment has been conducted,Aucune évaluation n’a été effectuée.
+241,106,1.0.1,impact18,item2-0,1,0,Assessment conducted; no performance differences identified.,Une évaluation a été effectuée et aucune différence de rendement n’a été relevée.
+242,106,1.0.1,impact18,item3-2,2,2,Assessment conducted; performance differences identified and are justified. Downstream impacts of performance difference have not been considered or addressed.,Une évaluation a été effectuée et les différences de rendement ont été relevées et sont justifiées. Les répercussions en aval de ces différences n’ont pas été prises en compte ou traitées.
+243,106,1.0.1,impact18,item4-2,3,2,Assessment conducted; performance differences identified which are not justified. Downstream impacts of the performance difference considered and addressed.,Une évaluation a été effectuée et les différences de rendement ont été relevées et sont injustifiées. Les répercussions en aval de ces différences ont été prises en compte et traitées.
+244,106,1.0.1,impact18,item5-1,4,1,Assessment conducted; performance differences identified and are justified. Downstream impacts have been considered and addressed.,Une évaluation a été effectuée et les différences de rendement ont été relevées et sont justifiées. Les répercussions en aval de ces différences ont été prises en compte et traitées.
+245,106,1.0.1,impact18,item6-3,5,3,Assessment conducted; performance differences are identified and are not justified. Downstream impacts of the performance differences not considered or addressed.,Une évaluation a été effectuée et les différences de rendement ont été relevées et sont injustifiées. Les répercussions en aval de ces différences n’ont pas été prises en compte ou traitées.
+246,110,1.0.1,impact19I,item1-0,0,0,Yes,Oui
+247,110,1.0.1,impact19I,item2-1,1,1,No,Non
+248,113,1.0.1,impact23,item1-1,0,1,Yes,Oui
+249,113,1.0.1,impact23,item2-0,1,0,No,Non
+250,116,1.0.1,impact26,item1-0,0,0,0 to 25% ,0 à 25 %
+251,116,1.0.1,impact26,item2-0,1,0,26 to 50%,26 % à 50 %
+252,116,1.0.1,impact26,item3-0,2,0,51 to 75%,51 % à 75 %
+253,116,1.0.1,impact26,item4-0,3,0,76 to 99%,76 % à 99 %
+254,116,1.0.1,impact26,item5-0,4,0,100% ,100 %
+255,116,1.0.1,impact26,item6-0,5,0,Unknown,Inconnue
+256,118,1.0.1,impact27,item1-1,0,1,Yes,Oui
+257,118,1.0.1,impact27,item2-0,1,0,No,Non
+258,120,1.0.1,impact28,item1-1,0,1,Little to no impact  ,"faible, voire nulle"
+259,120,1.0.1,impact28,item2-2,1,2,Moderate impact ,modérée 
+260,120,1.0.1,impact28,item3-3,2,3,High impact,élevée 
+261,120,1.0.1,impact28,item4-4,3,4,Very high impact ,très élevée 
+262,122,1.0.1,aboutDataSource1,item1-2,0,2,Yes,Oui
+263,122,1.0.1,aboutDataSource1,item2-0,1,0,No,Non
+264,123,1.0.1,aboutDataSource9,item1-0,0,0,Yes,Oui
+265,123,1.0.1,aboutDataSource9,item2-2,1,2,No,Non
+266,124,1.0.1,aboutDataSource10,item1-2,0,2,Yes,Oui
+267,124,1.0.1,aboutDataSource10,item2-0,1,0,No,Non
+268,125,1.0.1,aboutDataSource11,item1-0,0,0,Yes,Oui
+269,125,1.0.1,aboutDataSource11,item2-1,1,1,No,Non
+270,127,1.0.1,aboutDataSource14,item1-0,0,0,No sharing ,Non 
+271,127,1.0.1,aboutDataSource14,item2-1,1,1,Within your department,"Oui, au sein de votre organisation "
+272,127,1.0.1,aboutDataSource14,item3-1,2,1,With another federal department,"Oui, à une autre organisation fédérale"
+273,127,1.0.1,aboutDataSource14,item4-3,3,3,With a government from another jurisdiction,"Oui, à une autre administration publique "
+274,127,1.0.1,aboutDataSource14,item5-3,4,3,With a third party (private sector/NGO),"Oui, à un tiers (secteur privé/ONG) "
+275,127,1.0.1,aboutDataSource14,item6-1,5,1,Other,Autre
+276,129,1.0.1,aboutDataSource15,item1-0,0,0,Yes,Oui
+277,129,1.0.1,aboutDataSource15,item2-2,1,2,No,Non
+278,129,1.0.1,aboutDataSource15,item3-1,2,1,Unsure,Indéterminé
+279,133,1.0.1,aboutDataSource16,item1-2,0,2,Yes,Oui
+280,133,1.0.1,aboutDataSource16,item2-0,1,0,No,Non
+281,133,1.0.1,aboutDataSource16,item3-1,2,1,Unsure,Indéterminé
+282,137,1.0.1,aboutDataSource2,item1-0,0,0,None,Aucun
+283,137,1.0.1,aboutDataSource2,item2-1,1,1,Protected A,Protégé A
+284,137,1.0.1,aboutDataSource2,item4-3,2,3,Protected B,Protégé B
+285,137,1.0.1,aboutDataSource2,item6-3,3,3,Protected C,Protégé C
+286,137,1.0.1,aboutDataSource2,item3-2,4,2,Confidential,Confidentiel
+287,137,1.0.1,aboutDataSource2,item5-4,5,4,Secret,Secret
+288,137,1.0.1,aboutDataSource2,item7-4,6,4,Top Secret,Très Secret
+289,137,1.0.1,aboutDataSource2,item8-0,7,0,Other,Autre
+290,139,1.0.1,aboutDataSource17,item1-0,0,0,Yes,Oui
+291,139,1.0.1,aboutDataSource17,item2-2,1,2,No,Non
+292,139,1.0.1,aboutDataSource17,item3-0,2,0,Not applicable,Sans objet
+293,143,1.0.1,aboutDataSource3,item1-1,0,1,Federal Government,Le gouvernement fédéral
+294,143,1.0.1,aboutDataSource3,item2-2,1,2,Other Canadian Government (province/territorial/municipal),Une autre administration publique canadienne (provinciale/territoriale/municipale)
+295,143,1.0.1,aboutDataSource3,item3-3,2,3,Private sector / NGO / academia,"Le secteur privé, une ONG ou un organisme universitaire"
+296,144,1.0.1,aboutDataSource4,item1-2,0,2,Yes,Oui
+297,144,1.0.1,aboutDataSource4,item2-0,1,0,No,Non
+298,145,1.0.1,aboutDataSource5,item1-4,0,4,Yes,Oui
+299,145,1.0.1,aboutDataSource5,item2-0,1,0,No,Non
+300,146,1.0.1,aboutDataSource6,item1-4,0,4,Yes,Oui
+301,146,1.0.1,aboutDataSource6,item2-0,1,0,No,Non
+302,147,1.0.1,aboutDataSource7,item1-1,0,1,Your institution,Votre institution
+303,147,1.0.1,aboutDataSource7,item2-2,1,2,Another federal institution,Une autre institution fédérale
+304,147,1.0.1,aboutDataSource7,item3-3,2,3,Another level of government,Autre niveau de gouvernement
+305,147,1.0.1,aboutDataSource7,item4-4,3,4,A foreign government or non-government third party,Un gouvernement étranger ou un tiers non gouvernemental
+306,148,1.0.1,aboutDataSource8,item1-1,0,1,Your institution,Votre institution
+307,148,1.0.1,aboutDataSource8,item2-2,1,2,Another federal institution,Une autre institution fédérale
+308,148,1.0.1,aboutDataSource8,item3-3,2,3,Another level of government,Autre niveau de gouvernement
+309,148,1.0.1,aboutDataSource8,item4-4,3,4,A foreign government or non-government third party,Un gouvernement étranger ou un tiers non gouvernemental
+310,150,1.0.1,aboutDataSourceType1,item1-0,0,0,Yes,Oui
+311,150,1.0.1,aboutDataSourceType1,item2-0,1,0,No,Non
+312,151,1.0.1,aboutDataSourceType2,item1-2,0,2,Audio and text files,Fichiers audio et textuels
+313,151,1.0.1,aboutDataSourceType2,item2-4,1,4,Images and videos,Images et vidéos
+314,152,1.0.1,aboutDataSourceType3,item1-0,0,0,Yes,Oui
+315,152,1.0.1,aboutDataSourceType3,item2-0,1,0,No,Non
+316,154,1.0.1,consultationDesign1,item1-2,0,2,Yes,Oui
+317,154,1.0.1,consultationDesign1,item2-0,1,0,No,Non
+318,155,1.0.1,consultationDesign2,item2,0,0,Strategic Policy and Planning,Politique et planification stratégique
+319,155,1.0.1,consultationDesign2,item3,1,0,Data Governance,Gouvernance des données
+320,155,1.0.1,consultationDesign2,item4,2,0,Program Policy,Politique du programme
+321,155,1.0.1,consultationDesign2,item5,3,0,Legal Services,Services juridiques
+322,155,1.0.1,consultationDesign2,item6,4,0,Access to Information and Privacy,Bureau de l'accès à l'information et de la protection des renseignements personnels
+323,155,1.0.1,consultationDesign2,item7,5,0,Communications services,Services des communications
+324,155,1.0.1,consultationDesign2,item8,6,0,Client Experience / Client Relationship Management,Expérience de la clientèle et gestion de la relation avec celle-ci 
+325,155,1.0.1,consultationDesign2,item10,7,0,Digital Policy,Politique sur le numérique
+326,155,1.0.1,consultationDesign2,item11,8,0,Human Resources,Ressources humaines
+327,155,1.0.1,consultationDesign2,item12,9,0,TBS Office of the Chief Human Resources Officer,Bureau de la dirigeante principale des ressources humaines du SCT
+328,155,1.0.1,consultationDesign2,item13,10,0,TBS Office of the Chief Information Officer,Bureau du dirigeant principal de l'information du SCT
+329,155,1.0.1,consultationDesign2,item14,11,0,Office of the Privacy Commissioner of Canada,Commissariat à la protection de la vie privée du Canada
+330,155,1.0.1,consultationDesign2,item15,12,0,Networks for Equity-seeking Employees,Réseaux pour les employés visés par l'équité
+331,155,1.0.1,consultationDesign2,item16,13,0,Accessibility Working Groups,Groupes de travail sur l'accessibilité
+332,155,1.0.1,consultationDesign2,item17,14,0,2SLGBTQI+ Secretariat,Secrétariat 2ELGBTQI+
+333,155,1.0.1,consultationDesign2,item9,15,0,Other (describe),Autre (décrire)
+334,157,1.0.1,consultationDesign3,item1-2,0,2,Yes,Oui
+335,157,1.0.1,consultationDesign3,item2-0,1,0,No,Non
+336,158,1.0.1,consultationDesign4,item2,0,0,General Public,Grand public
+337,158,1.0.1,consultationDesign4,item7,1,0,Academia,Milieu universitaire
+338,158,1.0.1,consultationDesign4,item8,2,0,Industry,Industrie
+339,158,1.0.1,consultationDesign4,item11,3,0,Bargaining Agents,Agents négociateurs
+340,158,1.0.1,consultationDesign4,item12,4,0,Governments in other Jurisdictions,Gouvernements d'autres administrations
+341,158,1.0.1,consultationDesign4,item13,5,0,International Organizations,Organisations internationales
+342,158,1.0.1,consultationDesign4,item14,6,0,Clients or their Representatives,Clientèle ou les personnes qui la représentent
+343,158,1.0.1,consultationDesign4,item15,7,0,"Indigenous organizations, Elders, and leadership","Organisations, aînés et leadership autochtones "
+344,158,1.0.1,consultationDesign4,item16,8,0,Non-governmental organizations ,Organisations non gouvernementales 
+345,158,1.0.1,consultationDesign4,item19,9,0,Professional associations  ,Associations professionnelles  
+346,158,1.0.1,consultationDesign4,item9,10,0,Other (describe),Autre (décrire)
+347,161,1.0.1,consultationDesign6,item1-3,0,3,Yes,Oui
+348,161,1.0.1,consultationDesign6,item2-0,1,0,No,Non
+349,161,1.0.1,consultationDesign6,item3-0,2,0,Unsure,Je ne sais pas
+350,164,1.0.1,consultationDesign7,item1-3,0,3,Yes,Oui
+351,164,1.0.1,consultationDesign7,item2-0,1,0,No,Non
+352,164,1.0.1,consultationDesign7,item3-0,2,0,Unsure,Je ne sais pas
+353,167,1.0.1,consultationDesign8,item1,0,0,Fairness of outputs,Équité des résultats
+354,167,1.0.1,consultationDesign8,item2,1,0,Transparency of the system,Transparence du système
+355,167,1.0.1,consultationDesign8,item3,2,0,Barriers to access,Obstacles à l'accès
+356,167,1.0.1,consultationDesign8,item4,3,0,Surveillance,Surveillance.
+357,167,1.0.1,consultationDesign8,item5,4,0,Protection of personal information and/or other privacy concerns,Protection des renseignements personnels ou autres préoccupations en la matière
+358,167,1.0.1,consultationDesign8,item6,5,0,Human rights,Droits de la personne
+359,167,1.0.1,consultationDesign8,item7,6,0,Accessibility,Accessibilité
+360,167,1.0.1,consultationDesign8,item8,7,0,Accuracy,Exactitude
+361,167,1.0.1,consultationDesign8,item9,8,0,Other,Autres
+362,170,1.0.1,consultationImplementation1,item1-2,0,2,Yes,Oui
+363,170,1.0.1,consultationImplementation1,item2-0,1,0,No,Non
+364,171,1.0.1,consultationImplementation2,item2,0,0,Strategic Policy and Planning,Politique et planification stratégiques
+365,171,1.0.1,consultationImplementation2,item3,1,0,Data Governance,Gouvernance des données
+366,171,1.0.1,consultationImplementation2,item4,2,0,Program Policy,Politique du programme
+367,171,1.0.1,consultationImplementation2,item5,3,0,Legal Services,Services juridiques
+368,171,1.0.1,consultationImplementation2,item6,4,0,Access to Information and Privacy,Bureau de l'accès à l'information et de la protection des renseignements personnels
+369,171,1.0.1,consultationImplementation2,item7,5,0,Communications services,Services des communications
+370,171,1.0.1,consultationImplementation2,item8,6,0,Client Experience / Client Relationship Management,Expérience de la clientèle et gestion de la relation avec celle-ci 
+371,171,1.0.1,consultationImplementation2,item10,7,0,Digital Policy,Politique sur le numérique
+372,171,1.0.1,consultationImplementation2,item11,8,0,Human Resources,Ressources humaines
+373,171,1.0.1,consultationImplementation2,item12,9,0,TBS Office of the Chief Human Resources Officer,Bureau de la dirigeante principale des ressources humaines du SCT
+374,171,1.0.1,consultationImplementation2,item13,10,0,TBS Office of the Chief Information Officer,Bureau du dirigeant principal de l'information du SCT
+375,171,1.0.1,consultationImplementation2,item14,11,0,Office of the Privacy Commissioner of Canada,Commissariat à la protection de la vie privée du Canada
+376,171,1.0.1,consultationImplementation2,item15,12,0,Networks for Equity-seeking Employees,Réseaux pour les employés visés par l'équité
+377,171,1.0.1,consultationImplementation2,item16,13,0,Accessibility Working Groups,Groupes de travail sur l'accessibilité
+378,171,1.0.1,consultationImplementation2,item17,14,0,2SLGBTQI+ Secretariat,Secrétariat 2ELGBTQI+
+379,171,1.0.1,consultationImplementation2,item9,15,0,Other (describe),Autre (décrire)
+380,173,1.0.1,consultationImplementation3,item1-2,0,2,Yes,Oui
+381,173,1.0.1,consultationImplementation3,item2-0,1,0,No,Non
+382,174,1.0.1,consultationImplementation4,item2,0,0,General Public,Grand public
+383,174,1.0.1,consultationImplementation4,item7,1,0,Academia,Milieu universitaire
+384,174,1.0.1,consultationImplementation4,item8,2,0,Industry,Industrie
+385,174,1.0.1,consultationImplementation4,item11,3,0,Bargaining Agents,Agents négociateurs
+386,174,1.0.1,consultationImplementation4,item12,4,0,Governments in other Jurisdictions,Gouvernements d'autres administrations
+387,174,1.0.1,consultationImplementation4,item13,5,0,International Organizations,Organisations internationales
+388,174,1.0.1,consultationImplementation4,item14,6,0,Clients or their Representatives,Clientèle ou les personnes qui la représentent
+389,174,1.0.1,consultationImplementation4,item15,7,0,"Indigenous organizations, Elders, and leadership","Organisations, aînés et leadership autochtones "
+390,174,1.0.1,consultationImplementation4,item16,8,0,Non-governmental organizations ,Organisations non gouvernementales 
+391,174,1.0.1,consultationImplementation4,item19,9,0,Professional associations  ,Associations professionnelles  
+392,174,1.0.1,consultationImplementation4,item9,10,0,Other (describe),Autre (décrire)
+393,177,1.0.1,consultationImplementation6,item1-3,0,3,Yes,Oui
+394,177,1.0.1,consultationImplementation6,item2-0,1,0,No,Non
+395,177,1.0.1,consultationImplementation6,item3-0,2,0,Unsure,Je ne sais pas
+396,180,1.0.1,consultationImplementation7,item1-3,0,3,Yes,Oui
+397,180,1.0.1,consultationImplementation7,item2-0,1,0,No,Non
+398,180,1.0.1,consultationImplementation7,item3-0,2,0,Unsure,Je ne sais pas
+399,183,1.0.1,consultationImplementation8,item1,0,0,Fairness of outputs,Équité des résultats
+400,183,1.0.1,consultationImplementation8,item2,1,0,Transparency of the system,Transparence du système
+401,183,1.0.1,consultationImplementation8,item3,2,0,Barriers to access,Obstacles à l'accès
+402,183,1.0.1,consultationImplementation8,item4,3,0,Surveillance,Surveillance.
+403,183,1.0.1,consultationImplementation8,item5,4,0,Protection of personal information and/or other privacy concerns,Protection des renseignements personnels ou autres préoccupations en la matière
+404,183,1.0.1,consultationImplementation8,item6,5,0,Human rights,Droits de la personne
+405,183,1.0.1,consultationImplementation8,item7,6,0,Accessibility,Accessibilité
+406,183,1.0.1,consultationImplementation8,item8,7,0,Accuracy,Exactitude
+407,183,1.0.1,consultationImplementation8,item9,8,0,Other,Autres
+408,186,1.0.1,dataQualityDesign1,item1-3,0,3,Yes,Oui
+409,186,1.0.1,dataQualityDesign1,item2-0,1,0,No,Non
+410,187,1.0.1,dataQualityDesign2,item1-1,0,1,Yes,Oui
+411,187,1.0.1,dataQualityDesign2,item2-0,1,0,No,Non
+412,189,1.0.1,dataQualityDesign3,item1-1,0,1,Yes,Oui
+413,189,1.0.1,dataQualityDesign3,item2-0,1,0,No,Non
+414,190,1.0.1,dataQualityDesign4,item1-1,0,1,Yes,Oui
+415,190,1.0.1,dataQualityDesign4,item2-0,1,0,No,Non
+416,192,1.0.1,dataQualityDesign5,item1-2,0,2,Yes,Oui
+417,192,1.0.1,dataQualityDesign5,item2-0,1,0,No,Non
+418,192,1.0.1,dataQualityDesign5,item3-1,2,1,Not applicable,Sans objet
+419,194,1.0.1,dataQualityDesign7,item1-1,0,1,Yes,Oui
+420,194,1.0.1,dataQualityDesign7,item2-0,1,0,No,Non
+421,196,1.0.1,dataQualityDesign8,item1-2,0,2,Yes,Oui
+422,196,1.0.1,dataQualityDesign8,item2-0,1,0,No,Non
+423,197,1.0.1,dataQualityDesign9,item1-1,0,1,Yes,Oui
+424,197,1.0.1,dataQualityDesign9,item2-0,1,0,No,Non
+425,199,1.0.1,dataQualityDesign10,item1-2,0,2,Yes,Oui
+426,199,1.0.1,dataQualityDesign10,item2-0,1,0,No,Non
+427,200,1.0.1,dataQualityImplementation1,item1-3,0,3,Yes,Oui
+428,200,1.0.1,dataQualityImplementation1,item2-0,1,0,No,Non
+429,201,1.0.1,dataQualityImplementation2,item1-1,0,1,Yes,Oui
+430,201,1.0.1,dataQualityImplementation2,item2-0,1,0,No,Non
+431,203,1.0.1,dataQualityImplementation3,item1-1,0,1,Yes,Oui
+432,203,1.0.1,dataQualityImplementation3,item2-0,1,0,No,Non
+433,204,1.0.1,dataQualityImplementation4,item1-1,0,1,Yes,Oui
+434,204,1.0.1,dataQualityImplementation4,item2-0,1,0,No,Non
+435,206,1.0.1,dataQualityImplementation5,item1-2,0,2,Yes,Oui
+436,206,1.0.1,dataQualityImplementation5,item2-0,1,0,No,Non
+437,206,1.0.1,dataQualityImplementation5,item3-1,2,1,Not applicable,Sans objet
+438,208,1.0.1,dataQualityImplementation7,item1-1,0,1,Yes,Oui
+439,208,1.0.1,dataQualityImplementation7,item2-0,1,0,No,Non
+440,210,1.0.1,dataQualityImplementation8,item1-2,0,2,Yes,Oui
+441,210,1.0.1,dataQualityImplementation8,item2-0,1,0,No,Non
+442,211,1.0.1,dataQualityImplementation9,item1-1,0,1,Yes,Oui
+443,211,1.0.1,dataQualityImplementation9,item2-0,1,0,No,Non
+444,213,1.0.1,dataQualityImplementation10,item1-2,0,2,Yes,Oui
+445,213,1.0.1,dataQualityImplementation10,item2-0,1,0,No,Non
+446,214,1.0.1,fairnessDesign1,item1-1,0,1,Yes,Oui
+447,214,1.0.1,fairnessDesign1,item2-0,1,0,No,Non
+448,215,1.0.1,fairnessDesign1A,item1-1,0,1,Yes,Oui
+449,215,1.0.1,fairnessDesign1A,item2-0,1,0,No,Non
+450,216,1.0.1,fairnessDesign2,item1-2,0,2,Yes,Oui
+451,216,1.0.1,fairnessDesign2,item2-0,1,0,No,Non
+452,217,1.0.1,fairnessDesign3,item1-2,0,2,Yes,Oui
+453,217,1.0.1,fairnessDesign3,item2-0,1,0,No,Non
+454,218,1.0.1,fairnessDesign4,item1-2,0,2,Yes,Oui
+455,218,1.0.1,fairnessDesign4,item2-0,1,0,No,Non
+456,219,1.0.1,fairnessDesign5,item1-2,0,2,Yes,Oui
+457,219,1.0.1,fairnessDesign5,item2-0,1,0,No,Non
+458,220,1.0.1,fairnessDesign7,item1-1,0,1,Yes,Oui
+459,220,1.0.1,fairnessDesign7,item2-0,1,0,No,Non
+460,221,1.0.1,fairnessDesign10,item1-2,0,2,Yes,Oui
+461,221,1.0.1,fairnessDesign10,item2-0,1,0,No,Non
+462,222,1.0.1,fairnessDesign8,item1-2,0,2,Yes,Oui
+463,222,1.0.1,fairnessDesign8,item2-0,1,0,No,Non
+464,223,1.0.1,fairnessDesign9,item1-1,0,1,Yes,Oui
+465,223,1.0.1,fairnessDesign9,item2-0,1,0,No,Non
+466,224,1.0.1,fairnessDesign12,item1-2,0,2,Yes,Oui
+467,224,1.0.1,fairnessDesign12,item2-0,1,0,No,Non
+468,227,1.0.1,fairnessDesign13,item1-2,0,2,Yes,Oui
+469,227,1.0.1,fairnessDesign13,item2-0,1,0,No,Non
+470,229,1.0.1,fairnessDesign16,item1-2,0,2,Yes,Oui
+471,229,1.0.1,fairnessDesign16,item2-0,1,0,No,Non
+472,230,1.0.1,fairnessDesign17,item1-2,0,2,Yes,Oui
+473,230,1.0.1,fairnessDesign17,item2-0,1,0,No,Non
+474,230,1.0.1,fairnessDesign17,item3-0,2,0,Not applicable,Sans objet 
+475,231,1.0.1,fairnessDesign18,item1-2,0,2,Yes,Oui
+476,231,1.0.1,fairnessDesign18,item2-0,1,0,No,Non
+477,233,1.0.1,fairnessDesign19,item1-2,0,2,Yes,Oui
+478,233,1.0.1,fairnessDesign19,item2-0,1,0,No,Non
+479,234,1.0.1,fairnessDesign20,item1-2,0,2,Yes,Oui
+480,234,1.0.1,fairnessDesign20,item2-0,1,0,No,Non
+481,235,1.0.1,fairnessDesign21,item1-1,0,1,Clear time frame or service standards for timeliness ,Des délais clairs ou des normes de service en matière de rapidité d'exécution ont été établis 
+482,235,1.0.1,fairnessDesign21,item2-1,1,1,Clients are provided with adequate information about the decision-making process and have the opportunity to meaningfully participate,La clientèle reçoit toute l'information dont elle a besoin sur le processus décisionnel et a la possibilité d'y participer activement
+483,235,1.0.1,fairnessDesign21,item3-1,2,1,Clients are provided with all documents and information in which the administrative decision was based ,La clientèle reçoit tous les documents et l'information sur lesquels reposent les décisions administratives 
+484,235,1.0.1,fairnessDesign21,item4-1,3,1,Mechanism for assessing and responding to client feedback ,Un mécanisme permettant l'analyse et la prise en compte des commentaires de la clientèle a été mis en place
+485,235,1.0.1,fairnessDesign21,item5-1,4,1,Other,Autre
+486,237,1.0.1,fairnessDesign22,item1-2,0,2,Yes,Oui
+487,237,1.0.1,fairnessDesign22,item2-0,1,0,No,Non
+488,238,1.0.1,fairnessDesign22A,item1-2,0,2,Yes,Oui
+489,238,1.0.1,fairnessDesign22A,item2-0,1,0,No,Non
+490,239,1.0.1,fairnessDesign23,item1-2,0,2,Yes,Oui
+491,239,1.0.1,fairnessDesign23,item2-0,1,0,No,Non
+492,240,1.0.1,fairnessDesign24,item1-2,0,2,Yes,Oui
+493,240,1.0.1,fairnessDesign24,item2-0,1,0,No,Non
+494,241,1.0.1,fairnessDesign24A,item1-1,0,1,Yes,Oui
+495,241,1.0.1,fairnessDesign24A,item2-0,1,0,No,Non
+496,244,1.0.1,fairnessImplementation1,item1-1,0,1,Yes,Oui
+497,244,1.0.1,fairnessImplementation1,item2-0,1,0,No,Non
+498,245,1.0.1,fairnessImplementation1A,item1-1,0,1,Yes,Oui
+499,245,1.0.1,fairnessImplementation1A,item2-0,1,0,No,Non
+500,246,1.0.1,fairnessImplementation2,item1-2,0,2,Yes,Oui
+501,246,1.0.1,fairnessImplementation2,item2-0,1,0,No,Non
+502,247,1.0.1,fairnessImplementation3,item1-2,0,2,Yes,Oui
+503,247,1.0.1,fairnessImplementation3,item2-0,1,0,No,Non
+504,248,1.0.1,fairnessImplementation4,item1-2,0,2,Yes,Oui
+505,248,1.0.1,fairnessImplementation4,item2-0,1,0,No,Non
+506,249,1.0.1,fairnessImplementation5,item1-2,0,2,Yes,Oui
+507,249,1.0.1,fairnessImplementation5,item2-0,1,0,No,Non
+508,250,1.0.1,fairnessImplementation7,item1-1,0,1,Yes,Oui
+509,250,1.0.1,fairnessImplementation7,item2-0,1,0,No,Non
+510,251,1.0.1,fairnessImplementation10,item1-2,0,2,Yes,Oui
+511,251,1.0.1,fairnessImplementation10,item2-0,1,0,No,Non
+512,252,1.0.1,fairnessImplementation8,item1-2,0,2,Yes,Oui
+513,252,1.0.1,fairnessImplementation8,item2-0,1,0,No,Non
+514,253,1.0.1,fairnessImplementation9,item1-1,0,1,Yes,Oui
+515,253,1.0.1,fairnessImplementation9,item2-0,1,0,No,Non
+516,254,1.0.1,fairnessImplementation12,item1-2,0,2,Yes,Oui
+517,254,1.0.1,fairnessImplementation12,item2-0,1,0,No,Non
+518,257,1.0.1,fairnessImplementation13,item1-2,0,2,Yes,Oui
+519,257,1.0.1,fairnessImplementation13,item2-0,1,0,No,Non
+520,259,1.0.1,fairnessImplementation16,item1-2,0,2,Yes,Oui
+521,259,1.0.1,fairnessImplementation16,item2-0,1,0,No,Non
+522,260,1.0.1,fairnessImplementation17,item1-2,0,2,Yes,Oui
+523,260,1.0.1,fairnessImplementation17,item2-0,1,0,No,Non
+524,260,1.0.1,fairnessImplementation17,item3-0,2,0,Not applicable,Sans objet 
+525,261,1.0.1,fairnessImplementation18,item1-2,0,2,Yes,Oui
+526,261,1.0.1,fairnessImplementation18,item2-0,1,0,No,Non
+527,263,1.0.1,fairnessImplementation19,item1-2,0,2,Yes,Oui
+528,263,1.0.1,fairnessImplementation19,item2-0,1,0,No,Non
+529,264,1.0.1,fairnessImplementation20,item1-2,0,2,Yes,Oui
+530,264,1.0.1,fairnessImplementation20,item2-0,1,0,No,Non
+531,265,1.0.1,fairnessImplementation21,item1-1,0,1,Clear time frame or service standards for timeliness ,Des délais clairs ou des normes de service en matière de rapidité d'exécution ont été établis 
+532,265,1.0.1,fairnessImplementation21,item2-1,1,1,Clients are provided with adequate information about the decision-making process and have the opportunity to meaningfully participate,La clientèle reçoit toute l'information dont elle a besoin sur le processus décisionnel et a la possibilité d'y participer activement
+533,265,1.0.1,fairnessImplementation21,item3-1,2,1,Clients are provided with all documents and information in which the administrative decision was based ,La clientèle reçoit tous les documents et l'information sur lesquels reposent les décisions administratives 
+534,265,1.0.1,fairnessImplementation21,item4-1,3,1,Mechanism for assessing and responding to client feedback ,Un mécanisme permettant l'analyse et la prise en compte des commentaires de la clientèle a été mis en place
+535,265,1.0.1,fairnessImplementation21,item5-1,4,1,Other,Autre
+536,267,1.0.1,fairnessImplementation22,item1-2,0,2,Yes,Oui
+537,267,1.0.1,fairnessImplementation22,item2-0,1,0,No,Non
+538,268,1.0.1,fairnessImplementation22A,item1-2,0,2,Yes,Oui
+539,268,1.0.1,fairnessImplementation22A,item2-0,1,0,No,Non
+540,269,1.0.1,fairnessImplementation23,item1-2,0,2,Yes,Oui
+541,269,1.0.1,fairnessImplementation23,item2-0,1,0,No,Non
+542,270,1.0.1,fairnessImplementation24,item1-2,0,2,Yes,Oui
+543,270,1.0.1,fairnessImplementation24,item2-0,1,0,No,Non
+544,271,1.0.1,fairnessImplementation24A,item1-1,0,1,Yes,Oui
+545,271,1.0.1,fairnessImplementation24A,item2-0,1,0,No,Non
+546,274,1.0.1,privacyDesign1,item1-2,0,2,Yes,Oui
+547,274,1.0.1,privacyDesign1,item2-0,1,0,No,Non
+548,277,1.0.1,privacyDesign2,item1-2,0,2,Yes,Oui
+549,277,1.0.1,privacyDesign2,item2-0,1,0,No,Non
+550,279,1.0.1,privacyDesign9,item1-2,0,2,Yes,Oui
+551,279,1.0.1,privacyDesign9,item2-0,1,0,No,Non
+552,281,1.0.1,privacyDesign3,item1-1,0,1,Yes,Oui
+553,281,1.0.1,privacyDesign3,item2-0,1,0,No,Non
+554,282,1.0.1,privacyDesign4,item1-1,0,1,Yes,Oui
+555,282,1.0.1,privacyDesign4,item2-0,1,0,No,Non
+556,283,1.0.1,privacyDesign7,item1-1,0,1,Yes,Oui
+557,283,1.0.1,privacyDesign7,item2-0,1,0,No,Non
+558,285,1.0.1,privacyImplementation1,item1-2,0,2,Yes,Oui
+559,285,1.0.1,privacyImplementation1,item2-0,1,0,No,Non
+560,288,1.0.1,privacyImplementation2,item1-2,0,2,Yes,Oui
+561,288,1.0.1,privacyImplementation2,item2-0,1,0,No,Non
+562,290,1.0.1,privacyImplementation9,item1-2,0,2,Yes,Oui
+563,290,1.0.1,privacyImplementation9,item2-0,1,0,No,Non
+564,292,1.0.1,privacyImplementation3,item1-1,0,1,Yes,Oui
+565,292,1.0.1,privacyImplementation3,item2-0,1,0,No,Non
+566,293,1.0.1,privacyImplementation4,item1-1,0,1,Yes,Oui
+567,293,1.0.1,privacyImplementation4,item2-0,1,0,No,Non
+568,294,1.0.1,privacyImplementation7,item1-1,0,1,Yes,Oui
+569,294,1.0.1,privacyImplementation7,item2-0,1,0,No,Non
